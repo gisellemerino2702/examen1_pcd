@@ -1,0 +1,1001 @@
+sku,nombre,precio,moneda,categoria
+PROD-0001,Sony WH-1000XM5,7955.53,MXN,Gaming,dato_extra,72
+PROD-0002,Xbox Series X,1418.72,USD,Wearables
+PROD-0003,Huawei MateBook,1031.72,USD,Wearables
+PROD-0004,LG OLED C3,35905.71,MXN,Audio
+PROD-0005,Bose QC45,3911.26,MXN,Telefonía
+PROD-0006,Dell XPS 15,16799.43,MXN,Wearables
+PROD-0007,Canon EOS R6,511.28,USD,Gaming
+PROD-0008,Razer Blade 16,8541.29,MXN,Wearables
+PROD-0009,MacBook Air M3,11581.4,MXN,Fotografía
+PROD-0010,Asus ROG Phone,3257.76,MXN,Accesorios
+PROD-0011,Razer Blade 16,1022.93,USD,Audio
+PROD-0012,Razer Blade 16,41060.83,MXN,Gaming
+PROD-0013,JBL Flip 6,8167.96,MXN,Wearables
+PROD-0014,Samsung Tab S9,1434.95,USD,Fotografía
+PROD-0015,Samsung Tab S9,1978.48,USD,Cómputo
+PROD-0016,Sony WH-1000XM5,1475.23,USD,Cómputo
+PROD-0017,Nintendo Switch OLED,1584.5,USD,Accesorios
+PROD-0018,HP Spectre x360,423.26,USD,Audio
+PROD-0019,AirPods Pro 2,40932.69,MXN,Gaming
+PROD-0020,JBL Flip 6,null,USD,Accesorios
+PROD-0021,MacBook Air M3,6428.69,MXN,Video
+PROD-0022,Microsoft Surface Pro,17194.62,MXN,Telefonía
+PROD-0023,Asus ROG Phone,64.12,USD,Wearables
+PROD-0024,AirPods Pro 2,9337.69,MXN,Wearables
+PROD-0025,Microsoft Surface Pro,36572.77,MXN,Fotografía
+PROD-0026,Huawei MateBook,42190.51,MXN,Video
+PROD-0027,Xbox Series X,38387.0,MXN,Fotografía
+PROD-0028,Samsung Tab S9,677.02,USD,Accesorios
+PROD-0029,AirPods Pro 2,203.77,USD,Cómputo
+PROD-0030,Xbox Series X,425.26,USD,Fotografía
+PROD-0031,Apple Watch Ultra,11088.04,MXN,Accesorios
+PROD-0032,Apple Watch Ultra,642.2,USD,Fotografía
+PROD-0033,Bose QC45,1424.1,USD,Cómputo
+PROD-0034,Huawei MateBook,21983.24,MXN,Audio
+PROD-0035,Nintendo Switch OLED,1421.52,USD,Cómputo
+PROD-0036,Google Pixel 8,843.17,USD,Wearables
+PROD-0037,DJI Mini 3 Pro,17728.11,MXN,Video
+PROD-0038,Apple Watch Ultra,812.92,USD,Fotografía
+PROD-0039,iPad Pro 12.9,296.78,USD,Wearables
+PROD-0040,AirPods Pro 2,111.65,USD,Video
+PROD-0041,Xbox Series X,1504.78,USD,Fotografía
+PROD-0042,Huawei MateBook,2040.96,USD,Wearables
+PROD-0043,GoPro Hero 12,945.83,MXN,Video
+PROD-0044,Garmin Fenix 7,494.48,USD,Audio
+PROD-0045,Lenovo ThinkPad X1,1360.71,USD,Accesorios
+PROD-0046,MacBook Air M3,1187.51,USD,Telefonía
+PROD-0047,Apple Watch Ultra,174.12,USD,Cómputo
+PROD-0048,Sony WH-1000XM5,26814.49,MXN,Wearables
+PROD-0049,Sony PS5,965.82,USD,Wearables
+PROD-0050,Sony PS5,,MXN,Audio
+PROD-0051,Google Pixel 8,14107.66,,Fotografía
+PROD-0052,Garmin Fenix 7,966.89,USD,Fotografía
+PROD-0053,Google Pixel 8,28795.04,MXN,Cómputo
+PROD-0054,iPhone 15 Pro,11842.68,MXN,Cómputo
+
+PROD-0056,HP Spectre x360,1012.02,USD,Wearables
+PROD-0057,AirPods Pro 2,375.08,USD,Wearables
+PROD-0058,Samsung Tab S9,24461.62,MXN,Gaming
+PROD-0059,DJI Mini 3 Pro,5285.55,MXN,Accesorios
+PROD-0060,Dell XPS 15,1170.98,USD,Gaming
+PROD-0061,LG OLED C3,712.32,USD,Fotografía
+PROD-0062,Sony WH-1000XM5,1914.4,USD,Fotografía
+PROD-0063,GoPro Hero 12,2233.76,USD,Fotografía
+PROD-0064,Lenovo ThinkPad X1,2064.75,USD,Video
+PROD-0065,HP Spectre x360,6877.06,MXN,Gaming
+PROD-0066,HP Spectre x360,1292.88,USD,Telefonía
+PROD-0067,DJI Mini 3 Pro,#REF!,USD,Telefonía
+PROD-0068,MacBook Air M3,722.35,USD,Audio
+PROD-0069,Sony WH-1000XM5,21869.79,MXN,Audio
+PROD-0070,Garmin Fenix 7,616.08,USD,Fotografía
+PROD-0071,Razer Blade 16,7846.33,MXN,Video
+PROD-0072,Bose QC45,1220.23,USD,Accesorios
+PROD-0073,Samsung Galaxy S24,4009.33,MXN,Gaming
+PROD-0074,GoPro Hero 12,40035.14,MXN,Accesorios
+PROD-0075,Samsung Galaxy S24,43900.2,MXN,Gaming
+PROD-0076,Razer Blade 16,1263.48,USD,Fotografía
+PROD-0077,LG OLED C3,21282.51,MXN,Accesorios
+PROD-0078,HP Spectre x360,334.77,USD,Telefonía
+PROD-0079,GoPro Hero 12,932.21,USD,Video
+PROD-0080,Fitbit Sense 2,1585.05,USD,Gaming
+PROD-0081,DJI Mini 3 Pro,1810.74,USD,Telefonía
+PROD-0082,Microsoft Surface Pro,2200.7,USD,Audio
+PROD-0083,Sony WH-1000XM5,27063.36,MXN,Gaming
+PROD-0084,HP Spectre x360,7168.23,MXN,Gaming
+PROD-0085,Huawei MateBook,2343.63,?,Video
+PROD-0086,iPhone 15 Pro,1457.77,USD,Video
+PROD-0087,Fitbit Sense 2,2307.44,USD,Fotografía
+PROD-0088,Garmin Fenix 7,1467.1,USD,Cómputo
+PROD-0089,Samsung Tab S9,897.91,USD,Telefonía
+PROD-0090,Xbox Series X,17720.16,MXN,Video
+PROD-0091,Samsung Tab S9,235.73,USD,Audio
+PROD-0092,GoPro Hero 12,1668.75,USD,Audio
+PROD-0093,Kindle Paperwhite,3886.2,MXN,Video
+PROD-0094,iPad Pro 12.9,1387.71,,Cómputo
+PROD-0095,Canon EOS R6,12537.24,MXN,Wearables
+PROD-0096,Garmin Fenix 7,21386.92,MXN,Wearables
+PROD-0097,iPad Pro 12.9,30055.43,MXN,Wearables
+PROD-0098,AirPods Pro 2,16150.52,MXN,Gaming
+PROD-0099,Nintendo Switch OLED,1024.79,USD,Fotografía
+PROD-0100,Xbox Series X,35257.96,MXN,Fotografía
+PROD-0101,Kindle Paperwhite,2170.74,USD,Video
+PROD-0102,Asus ROG Phone,24305.97,MXN,Audio
+PROD-0103,Apple Watch Ultra,6571.08,MXN,Fotografía
+PROD-0104,GoPro Hero 12,18480.11,MXN,Wearables
+PROD-0105,Garmin Fenix 7,38678.9,MXN,Accesorios
+PROD-0106,iPad Pro 12.9,18205.23,MXN,Gaming
+PROD-0107,JBL Flip 6,338.63,USD,Gaming
+PROD-0108,HP Spectre x360,10448.27,MXN,Gaming
+PROD-0109,Nintendo Switch OLED,35094.88,MXN,Audio,dato_extra,80
+PROD-0110,Dell XPS 15,17778.55,MXN,Cómputo
+PROD-0111,iPad Pro 12.9,1616.68,USD,Accesorios
+PROD-0112,Samsung Galaxy S24,2056.35,USD,Audio
+
+PROD-0114,DJI Mini 3 Pro,34746.17,MXN,Audio
+PROD-0115,Lenovo ThinkPad X1,1474.3,USD,Cómputo
+PROD-0116,Samsung Tab S9,32760.21,MXN,Cómputo
+PROD-0117,Kindle Paperwhite,11926.79,MXN,Telefonía
+PROD-0118,Sony WH-1000XM5,967.56,USD,Gaming
+PROD-0119,Garmin Fenix 7,12082.4,MXN,Wearables
+PROD-0120,Bose QC45,34911.78,MXN,Telefonía
+PROD-0121,Huawei MateBook,688.44,USD,Cómputo
+PROD-0122,Canon EOS R6,95.58,USD,Fotografía
+PROD-0123,Razer Blade 16,196.69,USD,Telefonía
+PROD-0124,Sony PS5,11547.99,MXN,Accesorios
+
+PROD-0126,Google Pixel 8,7401.52,MXN,Accesorios
+PROD-0127,Apple Watch Ultra,1723.79,USD,Video
+PROD-0128,Nintendo Switch OLED,3757.44,MXN,Accesorios
+PROD-0129,MacBook Air M3,1063.6,USD,Cómputo
+PROD-0130,Dell XPS 15,316.15,USD,Wearables
+PROD-0131,Asus ROG Phone,23814.65,MXN,Telefonía
+PROD-0132,iPhone 15 Pro,32486.57,K,Audio
+PROD-0133,Fitbit Sense 2,7803.1,MXN,Audio
+PROD-0134,Samsung Galaxy S24,35406.95,MXN,Cómputo
+PROD-0135,Samsung Tab S9
+PROD-0136,Sony WH-1000XM5,31501.97,MXN,Cómputo
+PROD-0137,Sony PS5,null,MXN,Wearables
+PROD-0138,Nintendo Switch OLED,680.55,USD,Accesorios
+PROD-0139,GoPro Hero 12,19005.31,MXN,Audio
+PROD-0140,Razer Blade 16,4124.35,MXN,Gaming
+PROD-0141,iPhone 15 Pro,1231.57,USD,Audio,dato_extra,59
+PROD-0142,Google Pixel 8,1458.16,USD
+PROD-0143,Microsoft Surface Pro,1466.67,USD,Fotografía
+PROD-0144,iPhone 15 Pro,4158.22,MXN,Fotografía
+PROD-0145,Dell XPS 15,1259.21
+PROD-0146,Bose QC45,2450.62,USD,Audio
+PROD-0147,iPhone 15 Pro,1628.26,USD,Video
+PROD-0148,Garmin Fenix 7,19902.55,MXN,Fotografía
+PROD-0149,iPhone 15 Pro,218.07,USD,Cómputo
+PROD-0150,Fitbit Sense 2,1770.94,USD,Audio
+PROD-0151,Garmin Fenix 7,40352.02,MXN,Fotografía
+PROD-0152,Fitbit Sense 2,14638.49,MXN,Telefonía
+PROD-0153,Sony WH-1000XM5,33236.84,MXN,Video
+PROD-0154,Lenovo ThinkPad X1,63.98,USD,Gaming
+PROD-0155,Samsung Galaxy S24,1937.96,USD,Gaming
+PROD-0156,JBL Flip 6,,MXN,Audio
+PROD-0157,Sony PS5,772.5,USD,Cómputo
+PROD-0158,Fitbit Sense 2,2244.43,USD,Cómputo
+PROD-0159,Dell XPS 15,2390.61,USD,Cómputo
+PROD-0160,Razer Blade 16,1167.95,USD,Cómputo
+PROD-0161,MacBook Air M3,585.78,USD,Video
+PROD-0162,Canon EOS R6,1925.52,USD,Wearables
+PROD-0163,Apple Watch Ultra,1782.88,MXN,Wearables
+PROD-0164,Razer Blade 16,5741.45,MXN,Gaming
+PROD-0165,Sony PS5,952.41,USD,Cómputo
+PROD-0166,Dell XPS 15,26399.82,MXN,Gaming
+PROD-0167,Apple Watch Ultra,1555.59,USD,Wearables
+PROD-0168,Sony PS5,2391.24,USD,Video
+PROD-0169,Sony PS5,33260.73,MXN,Video
+PROD-0170,Sony PS5,85.64,USD,Cómputo
+PROD-0171,HP Spectre x360,853.7,USD,Cómputo
+PROD-0172,DJI Mini 3 Pro,34438.4,MXN,Accesorios
+PROD-0173,Canon EOS R6,11402.86,MXN,Gaming
+PROD-0174,Kindle Paperwhite,14424.88,MXN,Video
+PROD-0175,Canon EOS R6,30313.33,K,Video
+PROD-0176,Lenovo ThinkPad X1,1585.33,USD,Video
+PROD-0177,Dell XPS 15,938.98,USD,Fotografía
+PROD-0178,Asus ROG Phone,842.93,USD,Audio
+PROD-0179,Fitbit Sense 2,41769.85,MXN,Video
+PROD-0180,iPad Pro 12.9,995.77,USD
+PROD-0181,LG OLED C3,1785.25,USD,Accesorios
+PROD-0182,Bose QC45,2156.53,USD,Wearables
+PROD-0183,DJI Mini 3 Pro,31443.17,MXN,Accesorios
+PROD-0184,Xbox Series X,44.25,USD,Video
+PROD-0185,JBL Flip 6,9206.33,MXN,Cómputo
+PROD-0186,JBL Flip 6,2418.51,USD,Accesorios
+PROD-0187,DJI Mini 3 Pro,1089.13,USD,Accesorios
+
+PROD-0189,JBL Flip 6,25472.61,MXN,Telefonía
+PROD-0190,Apple Watch Ultra,,USD,Cómputo
+
+PROD-0192,GoPro Hero 12,1293.57,USD,Audio
+PROD-0193,Microsoft Surface Pro,23370.05,MXN,Wearables
+PROD-0194,Sony WH-1000XM5,8707.89,MXN,Video
+PROD-0195,Microsoft Surface Pro,2224.57,USD,Video
+PROD-0196,LG OLED C3,734.07,USD,Audio
+PROD-0197,Kindle Paperwhite,2290.31,USD,Gaming
+PROD-0198,HP Spectre x360,408.43,USD,Wearables
+PROD-0199,Samsung Galaxy S24,3936.18,MXN,Fotografía
+PROD-0200,AirPods Pro 2,38989.95,MXN,Accesorios
+PROD-0201,Huawei MateBook,36127.21,MXN,Fotografía
+PROD-0202,AirPods Pro 2,20716.96,MXN,Audio
+PROD-0203,Xbox Series X,7645.66,MXN,Fotografía
+PROD-0204,Sony PS5,1305.11,USD,Video
+PROD-0205,DJI Mini 3 Pro,180.22,USD,Accesorios,dato_extra,35
+PROD-0206,MacBook Air M3,21370.31,MXN,Audio
+PROD-0207,DJI Mini 3 Pro,38963.53,MXN,Cómputo
+PROD-0208,Bose QC45,1891.67,ZZ,Video
+PROD-0209,iPhone 15 Pro,483.9,USD,Accesorios
+PROD-0210,Kindle Paperwhite,30792.63,MXN,Audio
+PROD-0211,AirPods Pro 2,2237.55,USD,Wearables
+PROD-0212,Razer Blade 16,1796.39,USD,Telefonía
+PROD-0213,Microsoft Surface Pro,22788.19,MXN,Cómputo
+PROD-0214,Samsung Tab S9,1805.88,USD,Video
+PROD-0215,Samsung Tab S9,20353.38,MXN,Accesorios
+PROD-0216,Samsung Galaxy S24,637.92,MXN,Video
+PROD-0217,Fitbit Sense 2,620.99,USD,Video
+PROD-0218,Apple Watch Ultra,16701.61,MXN,Audio
+PROD-0219,Sony WH-1000XM5,2412.63,USD,Audio
+PROD-0220,AirPods Pro 2,41757.32,MXN,Cómputo
+PROD-0221,Canon EOS R6,25203.49,MXN,Fotografía
+
+PROD-0223,Apple Watch Ultra,1373.71,USD,Video
+PROD-0224,Huawei MateBook,2491.81,USD,Telefonía
+PROD-0225,AirPods Pro 2,2104.27,USD,Telefonía
+PROD-0226,iPhone 15 Pro,14995.45,MXN,Fotografía
+PROD-0227,DJI Mini 3 Pro,564.67,MXN,Audio
+PROD-0228,JBL Flip 6,32206.67,MXN,Wearables
+PROD-0229,DJI Mini 3 Pro,2175.64,USD,Audio
+PROD-0230,Xbox Series X,194.58,USD,Audio
+PROD-0231,Xbox Series X,863.89,USD,Cómputo
+PROD-0232,Apple Watch Ultra,2227.66,USD,Fotografía
+PROD-0233,Sony PS5,711.98,USD,Gaming
+PROD-0234,AirPods Pro 2,1576.67,USD,Accesorios
+PROD-0235,Lenovo ThinkPad X1,2463.11,USD,Video
+PROD-0236,Canon EOS R6,1696.49,USD,Audio
+PROD-0237,Samsung Tab S9,651.56,USD,Video
+PROD-0238,Garmin Fenix 7,11520.75,MXN,Telefonía
+PROD-0239,Bose QC45,1234.47,USD,Telefonía
+PROD-0240,AirPods Pro 2,1984.45,MXN,Wearables
+PROD-0241,Apple Watch Ultra,10644.96,MXN,Video
+PROD-0242,Nintendo Switch OLED,786.98,USD,Wearables
+PROD-0243,HP Spectre x360,36561.94,MXN,Audio
+
+PROD-0245,Razer Blade 16,39338.51,MXN,Telefonía
+PROD-0246,AirPods Pro 2,37354.24,MXN,Fotografía
+PROD-0247,Samsung Galaxy S24
+PROD-0248,Google Pixel 8,21174.46,MXN,Cómputo
+PROD-0249,Fitbit Sense 2,10670.99,MXN,Telefonía
+PROD-0250,Xbox Series X,20958.1,MXN,Telefonía
+PROD-0251,LG OLED C3,31865.51,MXN,Fotografía
+PROD-0252,Sony PS5,268.08,USD,Video
+PROD-0253,Razer Blade 16,1458.85,ZZ,Accesorios
+PROD-0254,Dell XPS 15,1510.57,USD,Audio
+PROD-0255,Samsung Tab S9,877.82,USD,Fotografía
+PROD-0256,Xbox Series X,3734.88,MXN,Gaming
+PROD-0257,Apple Watch Ultra,41498.17,MXN,Accesorios
+PROD-0258,Bose QC45,#REF!,MXN,Accesorios
+PROD-0259,Fitbit Sense 2,1534.35,USD,Telefonía
+PROD-0260,Lenovo ThinkPad X1,37683.8,MXN,Video
+PROD-0261,GoPro Hero 12,2184.27,USD,Fotografía
+PROD-0262,MacBook Air M3,35449.0,MXN,Gaming
+PROD-0263,iPad Pro 12.9,984.61,USD,Fotografía
+PROD-0264,Xbox Series X,772.19,USD,Accesorios
+PROD-0265,GoPro Hero 12,1797.84,USD,Wearables
+
+PROD-0267,Microsoft Surface Pro,1857.91,K,Wearables
+PROD-0268,Samsung Tab S9,918.28,USD,Audio
+PROD-0269,Sony WH-1000XM5,26522.57,MXN,Wearables
+PROD-0270,Razer Blade 16,43861.52,MXN,Video
+
+PROD-0272,Apple Watch Ultra,3231.77,MXN,Video
+PROD-0273,Samsung Galaxy S24,2102.36,USD,Accesorios
+PROD-0274,Sony PS5,1424.23,USD,Wearables
+PROD-0275,Nintendo Switch OLED,1607.9,USD,Audio
+PROD-0276,Samsung Galaxy S24,4162.47,MXN,Telefonía
+PROD-0277,Microsoft Surface Pro,1932.59,USD,Wearables
+PROD-0278,Bose QC45,2145.45,USD
+PROD-0279,MacBook Air M3,288.24,USD,Cómputo
+PROD-0280,Microsoft Surface Pro,error,USD,Fotografía
+PROD-0281,Nintendo Switch OLED,631.49,USD,Video
+PROD-0282,Google Pixel 8,2158.0,MXN,Telefonía
+PROD-0283,JBL Flip 6,18189.57,MXN,Fotografía
+PROD-0284,iPhone 15 Pro,44408.71,MXN,Accesorios
+PROD-0285,DJI Mini 3 Pro,42502.36,MXN,Video
+PROD-0286,Samsung Galaxy S24,100.95,USD,Telefonía
+PROD-0287,LG OLED C3,1024.31,USD,Telefonía
+PROD-0288,DJI Mini 3 Pro,632.2,USD,Fotografía
+PROD-0289,iPad Pro 12.9,20201.07,MXN,Gaming
+PROD-0290,Xbox Series X,2286.48,USD,Accesorios
+PROD-0291,Razer Blade 16,69.65,USD,Video
+PROD-0292,Nintendo Switch OLED,1052.14,USD,Fotografía
+PROD-0293,Microsoft Surface Pro,1686.92,USD,Cómputo
+PROD-0294,Lenovo ThinkPad X1,43602.16,MXN
+PROD-0295,Fitbit Sense 2,44109.64,MXN,Audio
+PROD-0296,AirPods Pro 2,1380.06,USD,Gaming
+PROD-0297,Apple Watch Ultra,762.02,MXN,Audio
+PROD-0298,Canon EOS R6,488.28,USD,Telefonía
+PROD-0299,JBL Flip 6,17832.84,MXN,Audio
+PROD-0300,Apple Watch Ultra,33501.16,MXN,Audio
+PROD-0301,Samsung Tab S9,870.2,USD,Gaming
+PROD-0302,Nintendo Switch OLED,846.12,USD,Telefonía
+PROD-0303,Apple Watch Ultra,1862.29,USD,Fotografía
+PROD-0304,AirPods Pro 2,331.25,USD,Video
+PROD-0305,Kindle Paperwhite,65.17,USD,Accesorios
+PROD-0306,AirPods Pro 2,139.25,USD,Wearables
+PROD-0307,Sony WH-1000XM5,1258.44,USD,Fotografía
+PROD-0308,Canon EOS R6,18265.24,MXN,Telefonía
+PROD-0309,iPhone 15 Pro,16108.31,,Gaming
+PROD-0310,Apple Watch Ultra,2479.8,USD,Wearables
+PROD-0311,Dell XPS 15,1377.57,USD,Audio,dato_extra,38
+PROD-0312,iPad Pro 12.9,36360.14,MXN,Audio
+PROD-0313,Xbox Series X,36019.07,MXN,Fotografía
+PROD-0314,Sony PS5,809.69,USD,Accesorios
+PROD-0315,AirPods Pro 2,1738.9,USD,Gaming
+PROD-0316,LG OLED C3,312.84,USD,Video
+PROD-0317,MacBook Air M3,286.43,USD,Video
+PROD-0318,DJI Mini 3 Pro,1936.67,USD,Telefonía
+PROD-0319,MacBook Air M3,22217.11,MXN,Cómputo
+PROD-0320,Bose QC45,2480.43,USD,Gaming
+PROD-0321,Lenovo ThinkPad X1,13165.91,MXN,Fotografía
+PROD-0322,Samsung Tab S9,351.9,USD,Audio
+PROD-0323,Xbox Series X,33110.96,MXN,Fotografía
+PROD-0324,Canon EOS R6,27748.35,MXN,Gaming
+PROD-0325,MacBook Air M3,40671.77,MXN,Accesorios
+PROD-0326,Garmin Fenix 7,15689.9,MXN,Fotografía
+PROD-0327,Google Pixel 8,23356.95,MXN,Gaming
+PROD-0328,GoPro Hero 12,1950.45,USD,Telefonía
+PROD-0329,Apple Watch Ultra,526.12,USD,Accesorios
+PROD-0330,LG OLED C3,1356.12,USD,Fotografía
+PROD-0331,Samsung Galaxy S24,1375.27,MXN,Audio
+PROD-0332,Fitbit Sense 2,634.74,USD,Cómputo
+PROD-0333,DJI Mini 3 Pro,44434.0,MXN,Audio
+PROD-0334,DJI Mini 3 Pro,35274.77,MXN,Audio
+PROD-0335,Garmin Fenix 7
+PROD-0336,Nintendo Switch OLED,2294.97,USD,Gaming
+PROD-0337,iPhone 15 Pro,412.84,USD,Video
+PROD-0338,Sony PS5,1084.55,USD,Video
+PROD-0339,AirPods Pro 2,1934.04,USD,Audio
+PROD-0340,Dell XPS 15,42729.81,MXN,Accesorios
+PROD-0341,JBL Flip 6,12110.01,MXN,Video
+PROD-0342,Razer Blade 16,291.24,USD,Accesorios
+PROD-0343,AirPods Pro 2,28139.22,MXN,Audio
+PROD-0344,Bose QC45,18285.74,MXN,Cómputo
+PROD-0345,JBL Flip 6,2154.06,USD,Video
+PROD-0346,iPad Pro 12.9,22824.76,MXN,Audio
+PROD-0347,Nintendo Switch OLED,639.42,USD,Gaming
+PROD-0348,Google Pixel 8,37714.38,MXN,Video
+PROD-0349,JBL Flip 6,678.35,USD,Cómputo
+PROD-0350,Garmin Fenix 7,15339.5,MXN,Accesorios
+PROD-0351,Microsoft Surface Pro,2168.91,USD,Fotografía
+PROD-0352,Asus ROG Phone,32217.76,MXN,Fotografía
+PROD-0353,iPhone 15 Pro,1274.68,USD,Fotografía
+PROD-0354,Huawei MateBook,1555.86,USD,Fotografía
+PROD-0355,Garmin Fenix 7,16.23,USD,Video
+PROD-0356,Nintendo Switch OLED,10992.81,MXN,Video
+PROD-0357,Huawei MateBook,5886.4,MXN,Gaming
+PROD-0358,Microsoft Surface Pro,43076.04,MXN,Accesorios
+PROD-0359,Garmin Fenix 7,2001.85,USD,Fotografía
+PROD-0360,iPhone 15 Pro,1479.25,USD,Fotografía
+PROD-0361,Kindle Paperwhite,223.95,USD,Telefonía
+PROD-0362,Apple Watch Ultra,14964.42,MXN,Wearables
+PROD-0363,Sony PS5,30983.4,MXN,Audio
+PROD-0364,Microsoft Surface Pro,35310.52,MXN,Fotografía
+PROD-0365,Lenovo ThinkPad X1,2394.53,USD,Gaming
+
+PROD-0367,Bose QC45,41371.18,MXN,Video
+PROD-0368,Nintendo Switch OLED,22534.61,MXN,Fotografía
+PROD-0369,Apple Watch Ultra,4279.62,MXN,Wearables
+PROD-0370,Sony PS5,40640.41,MXN,Wearables
+PROD-0371,Kindle Paperwhite,1011.23,USD,Fotografía
+PROD-0372,Razer Blade 16,60.58,USD,Gaming
+PROD-0373,Nintendo Switch OLED,9099.53,,Fotografía
+PROD-0374,Kindle Paperwhite,21609.64,MXN,Audio
+PROD-0375,Garmin Fenix 7,15444.84,MXN,Gaming
+PROD-0376,Lenovo ThinkPad X1,717.89,USD,Telefonía
+PROD-0377,Canon EOS R6,1451.1,USD,Fotografía
+PROD-0378,Microsoft Surface Pro,5435.82,MXN,Fotografía
+PROD-0379,Kindle Paperwhite,1471.77,USD,Gaming
+PROD-0380,Bose QC45,error,USD,Telefonía
+PROD-0381,Samsung Tab S9,466.09,USD,Telefonía
+PROD-0382,Fitbit Sense 2,2271.54,USD,Audio
+PROD-0383,GoPro Hero 12,37808.33,MXN,Audio
+PROD-0384,HP Spectre x360,2476.78,USD,Audio
+PROD-0385,Lenovo ThinkPad X1,1319.86,USD
+PROD-0386,Garmin Fenix 7,662.88,USD,Video
+PROD-0387,Asus ROG Phone,1187.57,USD,Audio
+PROD-0388,DJI Mini 3 Pro,1860.27,USD,Cómputo
+PROD-0389,iPad Pro 12.9,35726.01,MXN,Telefonía
+PROD-0390,Huawei MateBook,20665.65,MXN,Cómputo
+
+PROD-0392,Dell XPS 15,327.96,USD,Fotografía
+PROD-0393,Sony WH-1000XM5,1523.58,USD,Audio
+PROD-0394,Nintendo Switch OLED,1412.75,USD,Telefonía
+PROD-0395,Huawei MateBook,1232.32,USD,Accesorios
+PROD-0396,GoPro Hero 12,15625.22,MXN,Fotografía
+PROD-0397,JBL Flip 6,21884.56,MXN,Accesorios
+PROD-0398,Xbox Series X,1975.0,USD,Cómputo
+PROD-0399,iPad Pro 12.9,1516.43,USD,Accesorios
+PROD-0400,iPad Pro 12.9,27497.79,MXN,Audio
+PROD-0401,iPad Pro 12.9,2385.33,USD,Telefonía
+PROD-0402,GoPro Hero 12,340.35,MXN,Accesorios
+PROD-0403,Microsoft Surface Pro,1477.5,USD,Fotografía
+PROD-0404,JBL Flip 6,35082.3,MXN,Wearables
+PROD-0405,Samsung Tab S9,28715.68,MXN,Accesorios
+PROD-0406,MacBook Air M3,24751.94,MXN,Telefonía
+PROD-0407,Xbox Series X,11049.05,MXN,Video
+PROD-0408,JBL Flip 6,1936.44,USD,Accesorios
+PROD-0409,Sony WH-1000XM5,5950.58,MXN,Telefonía
+PROD-0410,Samsung Galaxy S24,28721.55,MXN,Accesorios
+PROD-0411,iPad Pro 12.9,15819.61,MXN,Cómputo
+PROD-0412,Microsoft Surface Pro,14663.91,MXN,Telefonía
+PROD-0413,Asus ROG Phone,393.97,USD,Wearables
+PROD-0414,Samsung Tab S9,36761.64,MXN
+PROD-0415,Apple Watch Ultra,1607.44,USD,Accesorios,dato_extra,44
+PROD-0416,Asus ROG Phone,42480.48,MXN,Telefonía
+PROD-0417,Samsung Galaxy S24,null,USD,Gaming
+PROD-0418,DJI Mini 3 Pro,660.78,USD,Telefonía
+PROD-0419,LG OLED C3,26983.65,K,Cómputo
+PROD-0420,GoPro Hero 12,24142.7,MXN,Gaming
+PROD-0421,Garmin Fenix 7,211.66,USD,Audio
+PROD-0422,Google Pixel 8,10084.83,MXN,Video
+PROD-0423,Kindle Paperwhite,1919.58,USD,Accesorios
+PROD-0424,Microsoft Surface Pro,2219.92,USD,Accesorios
+PROD-0425,HP Spectre x360,196.7,USD,Gaming
+PROD-0426,Dell XPS 15,852.08,USD,Gaming
+PROD-0427,Sony PS5,1899.86,USD,Accesorios
+PROD-0428,Huawei MateBook,34068.06,MXN,Video
+PROD-0429,GoPro Hero 12,#REF!,USD,Video
+PROD-0430,Asus ROG Phone,1063.98,USD,Audio,dato_extra,44
+PROD-0431,Fitbit Sense 2,1208.62,USD,Accesorios
+PROD-0432,Razer Blade 16,2462.96,USD,Gaming
+PROD-0433,HP Spectre x360,2006.11,USD,Audio
+PROD-0434,LG OLED C3,1121.35,USD,Video
+PROD-0435,Microsoft Surface Pro,520.35,USD,Accesorios
+PROD-0436,Huawei MateBook,1619.75,USD
+PROD-0437,Fitbit Sense 2,44692.04,MXN,Cómputo
+PROD-0438,GoPro Hero 12,701.16,USD,Telefonía
+PROD-0439,iPad Pro 12.9,N/A,MXN,Video
+PROD-0440,Huawei MateBook,1758.58,USD,Video
+PROD-0441,iPad Pro 12.9,1795.24,USD,Cómputo,dato_extra,37
+PROD-0442,Samsung Galaxy S24,13995.56,MXN,Audio
+PROD-0443,Bose QC45,1562.18,MXN,Video
+PROD-0444,AirPods Pro 2,1205.75,USD,Gaming
+PROD-0445,Lenovo ThinkPad X1,24993.46,MXN,Audio
+PROD-0446,Huawei MateBook,1185.1,USD,Audio
+PROD-0447,iPhone 15 Pro,729.81,USD,Audio
+PROD-0448,Google Pixel 8,5716.31,MXN,Video
+PROD-0449,HP Spectre x360,1923.69
+PROD-0450,Samsung Galaxy S24,5429.6,MXN,Audio
+PROD-0451,iPad Pro 12.9,25794.52,MXN,Video
+PROD-0452,iPad Pro 12.9,33547.09,MXN,Cómputo
+PROD-0453,iPad Pro 12.9,28842.75,MXN,Telefonía
+PROD-0454,JBL Flip 6,968.43,USD,Gaming
+PROD-0455,Garmin Fenix 7,27266.3,MXN,Cómputo
+PROD-0456,GoPro Hero 12,9009.35,MXN,Video
+PROD-0457,Bose QC45,900.11,USD,Wearables
+PROD-0458,Sony PS5,2105.09,USD,Telefonía
+PROD-0459,Sony WH-1000XM5,7539.07,MXN,Fotografía
+PROD-0460,Sony WH-1000XM5,1640.72,USD,Fotografía
+PROD-0461,Nintendo Switch OLED,1428.21,USD,Video
+PROD-0462,Canon EOS R6,804.83,USD,Cómputo
+PROD-0463,Samsung Tab S9,--,USD,Fotografía
+PROD-0464,Sony PS5,442.15,USD,Telefonía
+PROD-0465,Sony WH-1000XM5,89.87,,Fotografía
+PROD-0466,iPad Pro 12.9,1991.19,USD,Audio
+PROD-0467,Xbox Series X,18551.29,MXN,Cómputo
+PROD-0468,HP Spectre x360,12915.74,MXN,Cómputo
+PROD-0469,GoPro Hero 12,1985.4,USD,Fotografía
+PROD-0470,JBL Flip 6,1384.36,USD,Audio
+PROD-0471,MacBook Air M3,3455.76,MXN,Wearables
+PROD-0472,GoPro Hero 12,21699.56,?,Audio
+PROD-0473,Google Pixel 8,1142.12,USD,Audio
+PROD-0474,Sony WH-1000XM5,1322.39,USD,Cómputo
+PROD-0475,Bose QC45,42639.16,MXN,Fotografía
+PROD-0476,LG OLED C3,284.14,USD,Cómputo
+PROD-0477,Asus ROG Phone,437.11,USD,Accesorios
+PROD-0478,JBL Flip 6,36870.35,MXN,Telefonía
+PROD-0479,Samsung Tab S9,2820.96,MXN,Wearables
+PROD-0480,Bose QC45,851.92,USD,Audio
+PROD-0481,Canon EOS R6,386.8,USD,Accesorios
+PROD-0482,Sony WH-1000XM5,4384.84,MXN,Video
+PROD-0483,DJI Mini 3 Pro,17708.06,MXN,Gaming
+PROD-0484,Sony WH-1000XM5,43177.61,MXN,Accesorios
+PROD-0485,Apple Watch Ultra,1594.66,USD,Video
+PROD-0486,HP Spectre x360,31085.6,MXN,Gaming
+PROD-0487,Sony PS5,43985.97,MXN,Wearables
+PROD-0488,Razer Blade 16,3105.26,MXN,Fotografía
+PROD-0489,LG OLED C3,32642.74
+PROD-0490,Asus ROG Phone,34268.77,MXN,Audio
+PROD-0491,HP Spectre x360,15410.48,MXN,Telefonía
+PROD-0492,Microsoft Surface Pro,141.91,USD,Telefonía
+PROD-0493,Sony WH-1000XM5,1663.51,USD,Wearables
+PROD-0494,MacBook Air M3,27690.57,MXN,Cómputo
+PROD-0495,Sony WH-1000XM5,15206.04,MXN,Gaming
+PROD-0496,Microsoft Surface Pro,3594.55,MXN,Fotografía
+PROD-0497,Samsung Tab S9,21771.46,MXN,Wearables
+PROD-0498,iPhone 15 Pro,1044.08,USD,Cómputo
+PROD-0499,Nintendo Switch OLED,15229.12,MXN,Accesorios
+PROD-0500,Microsoft Surface Pro,21239.36,MXN,Video
+PROD-0501,Xbox Series X,16524.21,MXN,Accesorios
+PROD-0502,Microsoft Surface Pro,1902.8,MXN,Cómputo
+PROD-0503,Kindle Paperwhite,25929.98,MXN,Cómputo
+PROD-0504,Asus ROG Phone,21422.7,MXN,Telefonía
+PROD-0505,iPhone 15 Pro,2379.52,MXN,Audio
+PROD-0506,JBL Flip 6,2383.5,K,Video
+PROD-0507,Samsung Galaxy S24,1771.25,USD,Gaming
+
+PROD-0509,LG OLED C3,12514.15,MXN,Wearables
+PROD-0510,Nintendo Switch OLED,25039.54,MXN,Cómputo
+PROD-0511,Asus ROG Phone,329.34,USD,Audio
+PROD-0512,Xbox Series X,1743.83,USD,Fotografía
+PROD-0513,iPad Pro 12.9,29887.82,MXN,Cómputo
+PROD-0514,Razer Blade 16,1389.28,USD,Gaming
+PROD-0515,Xbox Series X,566.6,USD,Accesorios
+PROD-0516,Garmin Fenix 7,2211.24,USD,Gaming
+PROD-0517,LG OLED C3,34681.24,MXN,Telefonía
+PROD-0518,AirPods Pro 2,2289.74,ZZ,Telefonía
+PROD-0519,Samsung Galaxy S24,26394.95,MXN,Fotografía
+PROD-0520,GoPro Hero 12,31343.56,MXN,Gaming
+PROD-0521,Sony WH-1000XM5,237.67,MXN,Telefonía
+PROD-0522,Apple Watch Ultra,416.44,USD,Fotografía
+PROD-0523,Sony PS5,950.19,MXN,Fotografía
+PROD-0524,Apple Watch Ultra,1740.0,USD,Cómputo
+PROD-0525,DJI Mini 3 Pro,error,MXN,Cómputo
+PROD-0526,Xbox Series X,22503.27,MXN,Video
+PROD-0527,GoPro Hero 12,154.73,USD,Fotografía
+PROD-0528,Asus ROG Phone,2269.26,K,Telefonía
+PROD-0529,GoPro Hero 12,1647.44,USD,Cómputo
+PROD-0530,HP Spectre x360,23453.3,MXN,Gaming
+PROD-0531,Sony PS5,2157.17,USD,Gaming
+PROD-0532,iPad Pro 12.9,1837.29,USD,Audio
+PROD-0533,AirPods Pro 2,36398.28,MXN,Audio
+PROD-0534,Dell XPS 15,99.51,USD,Telefonía
+PROD-0535,MacBook Air M3,2346.16,USD,Video
+PROD-0536,Dell XPS 15,1703.18,USD,Cómputo
+PROD-0537,Kindle Paperwhite,1196.33,USD,Video
+PROD-0538,AirPods Pro 2,1063.47,USD,Wearables
+PROD-0539,Microsoft Surface Pro,#REF!,MXN,Accesorios
+PROD-0540,Huawei MateBook,20458.31,MXN,Telefonía
+PROD-0541,Bose QC45,5230.19,MXN,Fotografía
+PROD-0542,Google Pixel 8,43498.59,MXN,Gaming
+PROD-0543,JBL Flip 6,1535.76,USD,Telefonía
+PROD-0544,GoPro Hero 12,1264.76,USD,Accesorios
+PROD-0545,Lenovo ThinkPad X1,40338.79,MXN,Accesorios
+PROD-0546,Kindle Paperwhite,359.16,USD,Wearables
+PROD-0547,Fitbit Sense 2,44693.74,MXN,Gaming
+PROD-0548,LG OLED C3,2124.9,USD,Accesorios
+PROD-0549,LG OLED C3,1643.0,USD,Fotografía
+PROD-0550,Microsoft Surface Pro,2237.88,USD,Audio
+PROD-0551,Samsung Tab S9,205.95,USD,Audio
+PROD-0552,Bose QC45,#REF!,MXN,Video
+PROD-0553,Asus ROG Phone,4811.8,MXN,Fotografía
+PROD-0554,Samsung Tab S9,142.99,USD,Video
+PROD-0555,Bose QC45,31742.06,MXN,Accesorios
+PROD-0556,DJI Mini 3 Pro,32407.72,MXN,Gaming
+PROD-0557,iPad Pro 12.9,28234.08,MXN,Gaming
+PROD-0558,Fitbit Sense 2,3531.26,MXN,Cómputo
+PROD-0559,JBL Flip 6,25075.53,MXN,Fotografía
+PROD-0560,Canon EOS R6,150.5,USD,Audio
+PROD-0561,iPad Pro 12.9,1215.83,USD,Gaming
+PROD-0562,Microsoft Surface Pro,30912.42,MXN,Gaming
+PROD-0563,Samsung Galaxy S24,78.88,USD,Telefonía
+PROD-0564,Samsung Galaxy S24,440.35,USD,Cómputo
+PROD-0565,Lenovo ThinkPad X1,1189.68,USD,Accesorios
+PROD-0566,Asus ROG Phone,169.2,USD,Fotografía
+PROD-0567,DJI Mini 3 Pro,40020.35,MXN,Wearables
+PROD-0568,Nintendo Switch OLED,36233.71,MXN,Audio
+PROD-0569,JBL Flip 6,29963.13,MXN,Video
+PROD-0570,GoPro Hero 12,718.4,USD,Gaming
+PROD-0571,Dell XPS 15,25585.65,MXN,Wearables
+PROD-0572,DJI Mini 3 Pro,1569.08,USD,Gaming
+PROD-0573,Samsung Tab S9,1224.62,USD,Audio
+PROD-0574,Lenovo ThinkPad X1,26251.82,MXN,Telefonía
+PROD-0575,GoPro Hero 12,40138.73,MXN,Wearables
+PROD-0576,Dell XPS 15,37001.45,MXN,Cómputo
+PROD-0577,Kindle Paperwhite,440.6,USD,Fotografía
+PROD-0578,Asus ROG Phone,36943.2,MXN,Audio
+PROD-0579,DJI Mini 3 Pro,10749.34,MXN,Gaming
+PROD-0580,Samsung Tab S9,31055.67,MXN,Gaming
+PROD-0581,Samsung Tab S9,2394.95,USD,Audio
+PROD-0582,Lenovo ThinkPad X1,2453.37,MXN,Accesorios
+PROD-0583,AirPods Pro 2,1670.12,USD,Wearables
+PROD-0584,Fitbit Sense 2,2449.14,USD,Fotografía
+PROD-0585,iPad Pro 12.9,355.54,USD,Video
+PROD-0586,Canon EOS R6,3131.21,MXN,Video
+PROD-0587,Google Pixel 8,39173.32,MXN,Video
+PROD-0588,Huawei MateBook,2140.05,USD,Cómputo
+PROD-0589,Sony WH-1000XM5,35038.28,MXN,Wearables
+PROD-0590,Google Pixel 8,771.15,USD,Audio
+
+PROD-0592,LG OLED C3,1299.63,USD,Telefonía
+PROD-0593,iPhone 15 Pro,23157.84,MXN,Gaming
+PROD-0594,Asus ROG Phone,2307.33,USD,Accesorios
+PROD-0595,Garmin Fenix 7,336.51,USD,Telefonía
+PROD-0596,DJI Mini 3 Pro,40605.21,MXN,Audio
+PROD-0597,Samsung Galaxy S24,14350.7,MXN,Video
+PROD-0598,MacBook Air M3,14420.76,MXN,Video
+PROD-0599,Lenovo ThinkPad X1,1943.52,USD,Telefonía
+PROD-0600,Garmin Fenix 7,2441.36,USD,Telefonía
+PROD-0601,Apple Watch Ultra,460.66,USD,Video
+PROD-0602,Apple Watch Ultra,982.28,USD,Cómputo
+PROD-0603,JBL Flip 6,31195.91,MXN,Fotografía
+PROD-0604,Lenovo ThinkPad X1,835.55,USD,Wearables
+PROD-0605,Apple Watch Ultra,13237.43,MXN,Telefonía
+PROD-0606,Huawei MateBook,30027.48,MXN,Audio
+PROD-0607,Huawei MateBook,38766.68,MXN,Accesorios
+PROD-0608,Samsung Tab S9,1126.54,USD,Fotografía
+PROD-0609,Bose QC45,1848.65,USD,Wearables,dato_extra,75
+PROD-0610,GoPro Hero 12,2219.01,USD,Accesorios
+PROD-0611,Fitbit Sense 2,1788.5,USD,Fotografía
+PROD-0612,Sony WH-1000XM5,44143.72,MXN,Video
+PROD-0613,HP Spectre x360,2408.85,USD,Gaming
+PROD-0614,Sony WH-1000XM5,1546.05,USD,Video
+PROD-0615,AirPods Pro 2,--,USD,Fotografía
+PROD-0616,Asus ROG Phone,827.31,USD,Telefonía
+PROD-0617,Apple Watch Ultra,989.34,USD,Accesorios
+PROD-0618,Kindle Paperwhite,1417.0,USD,Telefonía
+PROD-0619,Apple Watch Ultra,9632.03,MXN,Accesorios
+PROD-0620,MacBook Air M3,940.46,USD,Fotografía
+PROD-0621,Huawei MateBook,25638.99,MXN,Audio
+PROD-0622,Microsoft Surface Pro,1889.15,USD,Fotografía
+PROD-0623,Canon EOS R6,885.54,USD,Audio
+PROD-0624,Sony PS5,24517.45,MXN,Video
+PROD-0625,Razer Blade 16,868.32,USD,Video
+PROD-0626,Dell XPS 15,872.73,USD,Fotografía
+PROD-0627,LG OLED C3,1740.79,USD,Fotografía
+PROD-0628,iPhone 15 Pro,1834.33,USD,Accesorios
+PROD-0629,LG OLED C3,30926.89,MXN,Gaming
+PROD-0630,Fitbit Sense 2,160.53,USD,Cómputo
+PROD-0631,Huawei MateBook,2085.15,USD,Fotografía
+PROD-0632,HP Spectre x360,3685.53,MXN,Accesorios
+PROD-0633,MacBook Air M3,310.96,USD,Audio
+PROD-0634,AirPods Pro 2,768.7,USD,Gaming
+PROD-0635,Apple Watch Ultra,23037.6,MXN,Wearables
+PROD-0636,JBL Flip 6,12392.82,MXN,Cómputo
+PROD-0637,iPhone 15 Pro,1542.33,USD,Gaming
+PROD-0638,iPad Pro 12.9,2416.39,USD,Cómputo
+PROD-0639,AirPods Pro 2,39490.25,MXN,Video
+PROD-0640,Samsung Galaxy S24,380.14,USD,Audio
+PROD-0641,Kindle Paperwhite,783.07,USD,Fotografía
+PROD-0642,MacBook Air M3,22601.2,MXN,Cómputo
+PROD-0643,Canon EOS R6,2037.37,USD,Wearables
+PROD-0644,GoPro Hero 12,10597.22,MXN,Accesorios
+PROD-0645,Razer Blade 16,2268.37,USD,Fotografía
+PROD-0646,Huawei MateBook,24615.97,MXN,Video
+PROD-0647,Sony PS5,40823.79,MXN,Fotografía
+PROD-0648,Huawei MateBook,217.62,USD,Video
+PROD-0649,Dell XPS 15,1688.17,USD,Audio
+PROD-0650,Dell XPS 15,10122.58,MXN,Accesorios
+PROD-0651,Garmin Fenix 7,692.76,MXN,Telefonía
+PROD-0652,iPad Pro 12.9,31760.52,MXN,Cómputo
+PROD-0653,Garmin Fenix 7,2262.98,USD,Cómputo
+PROD-0654,JBL Flip 6,905.72,USD,Video
+PROD-0655,GoPro Hero 12,299.96,USD,Video
+PROD-0656,LG OLED C3,699.24,USD,Video
+PROD-0657,Asus ROG Phone,616.24,USD,Accesorios
+
+PROD-0659,Lenovo ThinkPad X1,8455.73,MXN,Audio
+
+PROD-0661,Huawei MateBook,error,USD,Gaming
+PROD-0662,iPhone 15 Pro,10262.35,MXN,Audio
+PROD-0663,Nintendo Switch OLED,2002.23,USD,Video
+PROD-0664,iPad Pro 12.9,11485.86,MXN,Fotografía
+PROD-0665,Kindle Paperwhite,1013.22,USD,Cómputo
+PROD-0666,HP Spectre x360,1195.56,USD,Audio
+PROD-0667,iPhone 15 Pro,1038.81,USD,Cómputo
+PROD-0668,Samsung Galaxy S24,29285.25,MXN,Gaming
+PROD-0669,Dell XPS 15,26023.98,MXN,Wearables
+PROD-0670,Fitbit Sense 2,782.22,USD,Wearables
+PROD-0671,Microsoft Surface Pro,2277.8,USD,Wearables
+PROD-0672,Microsoft Surface Pro,1914.76,USD,Fotografía
+PROD-0673,Nintendo Switch OLED,944.98,USD,Cómputo
+PROD-0674,Microsoft Surface Pro,7299.51,X,Video
+PROD-0675,Nintendo Switch OLED,21065.47,MXN,Accesorios
+PROD-0676,Bose QC45,7686.25,MXN,Video
+PROD-0677,MacBook Air M3,36597.06,MXN,Wearables
+PROD-0678,Razer Blade 16,2420.97,USD,Wearables
+PROD-0679,LG OLED C3,35447.1,MXN,Accesorios
+PROD-0680,Samsung Galaxy S24,36192.2,MXN,Fotografía
+PROD-0681,JBL Flip 6,3518.3,MXN,Cómputo
+PROD-0682,Nintendo Switch OLED,2140.52,USD,Video
+PROD-0683,Microsoft Surface Pro,13834.33,MXN,Gaming
+PROD-0684,Nintendo Switch OLED,205.87,USD,Audio
+PROD-0685,Samsung Tab S9,2256.47,USD,Accesorios
+PROD-0686,Samsung Galaxy S24,15217.81,MXN,Fotografía
+PROD-0687,JBL Flip 6,1783.92,USD,Video
+PROD-0688,Google Pixel 8,2409.59,USD,Accesorios
+PROD-0689,DJI Mini 3 Pro,43903.56,MXN,Gaming
+PROD-0690,HP Spectre x360,2466.93,USD,Cómputo
+PROD-0691,Bose QC45,2301.16,USD,Accesorios
+PROD-0692,Asus ROG Phone,1261.64,USD,Video
+PROD-0693,GoPro Hero 12,143.28,USD,Gaming
+PROD-0694,Kindle Paperwhite,6911.34,MXN,Video
+PROD-0695,Xbox Series X,2099.3,USD,Video
+PROD-0696,Apple Watch Ultra,1529.57,USD,Wearables
+PROD-0697,Garmin Fenix 7,462.91,USD,Audio
+PROD-0698,Samsung Tab S9,#REF!,MXN,Fotografía
+PROD-0699,HP Spectre x360,39390.29,MXN,Fotografía
+PROD-0700,DJI Mini 3 Pro,14595.49,MXN,Video
+PROD-0701,DJI Mini 3 Pro,25368.56,MXN,Video
+PROD-0702,Sony WH-1000XM5,1979.72,USD,Cómputo
+PROD-0703,Bose QC45,43153.22,MXN,Wearables
+PROD-0704,Fitbit Sense 2,11783.43,MXN,Telefonía
+PROD-0705,Microsoft Surface Pro,915.04,USD,Telefonía
+PROD-0706,Fitbit Sense 2,1966.3,USD,Fotografía
+PROD-0707,Sony WH-1000XM5,1195.48,USD,Fotografía
+PROD-0708,Asus ROG Phone,26622.26,MXN,Audio
+PROD-0709,LG OLED C3,31964.3,MXN,Wearables
+PROD-0710,Lenovo ThinkPad X1,6207.67,?,Gaming
+PROD-0711,Huawei MateBook,1985.65,USD,Video
+PROD-0712,Kindle Paperwhite,1936.0,MXN,Telefonía
+PROD-0713,Fitbit Sense 2,1568.2,USD,Wearables,dato_extra,67
+PROD-0714,Bose QC45,7817.57,MXN,Audio
+PROD-0715,Canon EOS R6,30534.21,MXN,Gaming
+PROD-0716,Dell XPS 15,895.45,USD,Accesorios
+PROD-0717,LG OLED C3,1593.42,USD,Gaming
+PROD-0718,DJI Mini 3 Pro,32.09,ZZ,Wearables
+PROD-0719,Samsung Tab S9,1143.2,USD,Wearables
+PROD-0720,Xbox Series X,40125.24,MXN,Cómputo,dato_extra,23
+PROD-0721,Microsoft Surface Pro,39206.93,MXN,Accesorios
+PROD-0722,iPad Pro 12.9,1457.04,USD,Audio
+PROD-0723,Lenovo ThinkPad X1,1497.81,USD,Fotografía
+PROD-0724,Garmin Fenix 7,414.13,USD,Fotografía
+PROD-0725,Canon EOS R6,11477.21,MXN,Gaming,dato_extra,82
+PROD-0726,Canon EOS R6,1721.25,USD,Gaming
+PROD-0727,Kindle Paperwhite,6403.9,MXN,Cómputo
+PROD-0728,iPad Pro 12.9,1046.05,USD,Gaming
+PROD-0729,JBL Flip 6,176.49,USD,Cómputo
+PROD-0730,Google Pixel 8,443.29,USD,Gaming
+PROD-0731,Huawei MateBook,244.71
+PROD-0732,Bose QC45,1264.21,USD,Fotografía
+PROD-0733,Dell XPS 15,1441.65,MXN,Cómputo
+PROD-0734,Xbox Series X,38258.14,MXN,Wearables
+PROD-0735,Razer Blade 16,264.95,USD,Fotografía
+PROD-0736,MacBook Air M3,1004.01,USD,Audio
+PROD-0737,Samsung Tab S9,5955.99,MXN,Gaming
+PROD-0738,Lenovo ThinkPad X1,1543.98,ZZ,Gaming
+PROD-0739,GoPro Hero 12,20473.53,MXN,Telefonía
+PROD-0740,HP Spectre x360,2395.72,USD,Accesorios
+PROD-0741,JBL Flip 6,12578.09,MXN,Wearables
+PROD-0742,GoPro Hero 12,10040.05,MXN,Video
+PROD-0743,Garmin Fenix 7,12168.65,MXN,Telefonía
+PROD-0744,Nintendo Switch OLED,2090.86,USD,Cómputo
+PROD-0745,DJI Mini 3 Pro,1003.31,USD,Fotografía
+PROD-0746,Asus ROG Phone,9357.71,MXN,Accesorios
+PROD-0747,Xbox Series X,8711.47,MXN,Gaming
+PROD-0748,MacBook Air M3,31988.89,MXN,Wearables
+PROD-0749,LG OLED C3,11686.37,MXN,Audio
+PROD-0750,LG OLED C3,1124.28,USD,Wearables
+PROD-0751,Fitbit Sense 2,33639.45,MXN,Telefonía
+PROD-0752,Lenovo ThinkPad X1,3087.05,MXN,Telefonía
+PROD-0753,Kindle Paperwhite,610.21,USD,Video
+PROD-0754,iPhone 15 Pro,5550.46,MXN,Accesorios
+PROD-0755,Xbox Series X,2311.06,USD,Audio
+PROD-0756,Samsung Galaxy S24,1196.01,USD,Fotografía
+PROD-0757,Samsung Galaxy S24,21664.37,MXN,Accesorios
+PROD-0758,Nintendo Switch OLED,41742.56,MXN,Fotografía
+PROD-0759,AirPods Pro 2,27278.31,MXN,Wearables
+PROD-0760,Asus ROG Phone,258.3,USD,Wearables
+PROD-0761,Microsoft Surface Pro,1010.28,USD,Video,dato_extra,40
+PROD-0762,Bose QC45,21064.93,MXN,Wearables
+PROD-0763,Bose QC45,15929.64,MXN,Video
+PROD-0764,Apple Watch Ultra,41378.11,MXN,Cómputo
+PROD-0765,Apple Watch Ultra,1269.5,USD,Audio
+PROD-0766,LG OLED C3,445.7,USD,Audio,dato_extra,51
+PROD-0767,LG OLED C3,1629.06,USD,Fotografía
+PROD-0768,Google Pixel 8,33922.64,MXN,Audio
+PROD-0769,Huawei MateBook,17792.79,MXN,Video
+PROD-0770,MacBook Air M3,707.73,USD,Fotografía
+PROD-0771,HP Spectre x360,2178.5,USD,Wearables
+PROD-0772,MacBook Air M3,12683.4,MXN,Wearables
+PROD-0773,Samsung Galaxy S24,15474.17,MXN,Video
+PROD-0774,Canon EOS R6,1072.75,USD,Fotografía
+PROD-0775,Sony PS5,26831.45,MXN,Audio
+PROD-0776,Xbox Series X,6835.85,MXN,Audio
+PROD-0777,HP Spectre x360,24044.69,MXN,Wearables
+PROD-0778,Google Pixel 8,2365.36,USD,Cómputo
+PROD-0779,MacBook Air M3,21810.78,MXN,Fotografía
+PROD-0780,Samsung Tab S9,465.39,USD,Video
+PROD-0781,Nintendo Switch OLED,42177.95,MXN,Wearables
+PROD-0782,Google Pixel 8,42279.41,MXN,Wearables
+PROD-0783,iPhone 15 Pro,31870.06,MXN,Cómputo
+PROD-0784,Kindle Paperwhite,670.27,USD,Accesorios
+PROD-0785,Samsung Tab S9,1105.4,USD,Telefonía
+PROD-0786,LG OLED C3,28016.22,MXN,Wearables
+PROD-0787,MacBook Air M3,304.63,USD,Telefonía
+PROD-0788,Canon EOS R6,176.87,USD,Cómputo
+PROD-0789,Fitbit Sense 2,1462.08,USD,Video
+PROD-0790,AirPods Pro 2,44821.37,MXN,Audio
+PROD-0791,AirPods Pro 2,590.24,USD,Audio
+PROD-0792,AirPods Pro 2,28062.85,MXN,Accesorios
+PROD-0793,Google Pixel 8,39839.82,MXN,Accesorios
+PROD-0794,DJI Mini 3 Pro,2056.32,USD,Gaming
+PROD-0795,iPhone 15 Pro,2358.24,MXN,Gaming
+PROD-0796,LG OLED C3,1799.13,USD,Gaming
+PROD-0797,MacBook Air M3,1769.28,USD,Audio
+PROD-0798,JBL Flip 6,27602.69,MXN,Telefonía
+PROD-0799,JBL Flip 6,27962.8,MXN,Video,dato_extra,58
+PROD-0800,Dell XPS 15,26695.9,MXN,Audio
+PROD-0801,Apple Watch Ultra,15054.12,MXN,Wearables
+PROD-0802,JBL Flip 6,33233.04,MXN,Cómputo
+PROD-0803,Kindle Paperwhite,372.21,USD,Video
+PROD-0804,Asus ROG Phone,2210.95,USD,Video
+PROD-0805,Sony WH-1000XM5,41573.14,MXN,Audio
+PROD-0806,Dell XPS 15,933.64,USD,Gaming,dato_extra,61
+PROD-0807,Bose QC45,670.25,USD,Cómputo
+PROD-0808,Samsung Galaxy S24,856.31,USD,Cómputo
+PROD-0809,Bose QC45,2287.68,USD,Accesorios
+PROD-0810,Asus ROG Phone,1531.92,USD,Cómputo
+PROD-0811,Asus ROG Phone,416.28,USD,Wearables
+PROD-0812,HP Spectre x360,1418.98,USD,Cómputo
+PROD-0813,MacBook Air M3,1307.7,MXN,Video
+PROD-0814,GoPro Hero 12,1290.51,USD,Video
+PROD-0815,Sony PS5,32753.03,MXN,Gaming
+PROD-0816,Kindle Paperwhite,974.94,USD,Gaming
+PROD-0817,AirPods Pro 2,1687.12,USD,Fotografía
+PROD-0818,JBL Flip 6,593.02,USD,Audio
+PROD-0819,Canon EOS R6,7034.08,MXN,Telefonía
+PROD-0820,iPhone 15 Pro,2098.45,USD,Audio
+PROD-0821,Dell XPS 15,1084.58,USD,Gaming
+PROD-0822,Microsoft Surface Pro,199.69,USD,Cómputo
+PROD-0823,HP Spectre x360,36447.71,MXN,Video
+PROD-0824,Fitbit Sense 2,735.66,USD,Accesorios
+PROD-0825,JBL Flip 6,1988.16,USD,Video
+PROD-0826,JBL Flip 6,9940.57,MXN,Audio
+PROD-0827,AirPods Pro 2,1352.27,USD,Video
+PROD-0828,Fitbit Sense 2,24479.68,MXN,Gaming
+PROD-0829,Sony PS5,2430.38,USD,Wearables
+PROD-0830,Garmin Fenix 7,118.05,USD,Accesorios
+PROD-0831,Huawei MateBook,33889.06,MXN
+PROD-0832,Samsung Tab S9,37487.3,MXN,Fotografía
+PROD-0833,MacBook Air M3,44510.99,MXN,Audio
+PROD-0834,HP Spectre x360,2288.43,USD,Gaming
+PROD-0835,Sony PS5,32909.77,MXN,Video
+PROD-0836,Xbox Series X,39937.33,MXN,Gaming
+PROD-0837,Dell XPS 15,6096.53,MXN,Audio
+PROD-0838,Xbox Series X,5079.09,?,Gaming
+PROD-0839,Huawei MateBook,36205.22,MXN,Cómputo
+PROD-0840,Sony PS5,38553.08,MXN,Video
+PROD-0841,Kindle Paperwhite,9879.39,MXN,Cómputo
+PROD-0842,Samsung Galaxy S24,21093.37,MXN,Video
+PROD-0843,Xbox Series X,1282.57,USD,Cómputo
+PROD-0844,Dell XPS 15,28737.23,MXN,Cómputo,dato_extra,92
+PROD-0845,Dell XPS 15,211.57,USD,Cómputo
+PROD-0846,HP Spectre x360,2474.44,USD,Fotografía
+PROD-0847,MacBook Air M3,680.95,USD,Audio
+PROD-0848,GoPro Hero 12,768.45,K,Gaming
+PROD-0849,Samsung Tab S9,2488.21,USD,Fotografía
+PROD-0850,Google Pixel 8,858.22,USD,Telefonía
+PROD-0851,Asus ROG Phone,966.34,USD,Gaming
+PROD-0852,Fitbit Sense 2,11061.01,MXN,Wearables
+PROD-0853,Microsoft Surface Pro,43044.78,MXN,Telefonía
+PROD-0854,iPhone 15 Pro,1161.56,USD,Video
+PROD-0855,iPhone 15 Pro,602.49,USD,Cómputo
+PROD-0856,iPad Pro 12.9,1539.76,USD,Accesorios
+PROD-0857,GoPro Hero 12,14974.84,MXN,Audio
+PROD-0858,Sony WH-1000XM5,1630.69,USD,Audio
+PROD-0859,Lenovo ThinkPad X1,1603.24,USD,Audio
+PROD-0860,iPad Pro 12.9,1840.13,MXN,Gaming
+PROD-0861,Kindle Paperwhite,42998.24,MXN,Telefonía,dato_extra,38
+PROD-0862,Huawei MateBook,1588.5,USD,Cómputo
+PROD-0863,JBL Flip 6,1044.92,USD,Accesorios
+PROD-0864,Samsung Tab S9,971.67,USD,Telefonía
+PROD-0865,Canon EOS R6,1236.01,USD,Accesorios
+PROD-0866,Xbox Series X,1999.0,?,Cómputo
+PROD-0867,Kindle Paperwhite,14428.51,MXN,Telefonía
+PROD-0868,Xbox Series X,26241.69,MXN,Audio
+PROD-0869,Sony WH-1000XM5,26859.89,MXN,Telefonía
+PROD-0870,Sony WH-1000XM5,1951.1,USD,Accesorios
+PROD-0871,LG OLED C3,1228.9,USD,Gaming
+PROD-0872,Google Pixel 8,920.0,USD,Gaming
+PROD-0873,Fitbit Sense 2
+
+PROD-0875,DJI Mini 3 Pro,19997.85,MXN,Video
+
+PROD-0877,Sony WH-1000XM5,2049.21,USD,Telefonía
+PROD-0878,Nintendo Switch OLED,991.47,USD,Fotografía
+PROD-0879,JBL Flip 6,2280.42,MXN,Telefonía
+PROD-0880,DJI Mini 3 Pro,15740.1,MXN,Audio
+PROD-0881,Bose QC45,1566.07,ZZ,Audio
+PROD-0882,Apple Watch Ultra,17.5,USD,Wearables
+PROD-0883,Asus ROG Phone,9792.27,MXN,Fotografía
+PROD-0884,Xbox Series X,13339.67,MXN,Gaming
+PROD-0885,Xbox Series X,1486.32,USD,Accesorios
+PROD-0886,Nintendo Switch OLED,27138.22,MXN,Wearables
+PROD-0887,Samsung Galaxy S24,34862.73,MXN,Audio
+PROD-0888,Huawei MateBook,1599.16,USD,Video
+PROD-0889,Apple Watch Ultra,31197.47,MXN,Video
+PROD-0890,Apple Watch Ultra,1590.73,,Gaming
+PROD-0891,Apple Watch Ultra,33804.67,MXN,Video
+PROD-0892,Samsung Galaxy S24,37048.24,MXN,Cómputo
+PROD-0893,Dell XPS 15,4407.69,MXN,Cómputo
+PROD-0894,GoPro Hero 12,196.83,USD,Gaming
+PROD-0895,iPad Pro 12.9,1558.65,USD,Video
+PROD-0896,Kindle Paperwhite,22238.04,MXN,Gaming
+PROD-0897,JBL Flip 6,1155.39,USD,Audio
+PROD-0898,iPhone 15 Pro,33459.74,MXN,Gaming
+PROD-0899,Bose QC45,1469.44,USD,Audio
+PROD-0900,Kindle Paperwhite,22428.15,MXN,Gaming
+PROD-0901,Canon EOS R6,14280.65,MXN,Wearables
+PROD-0902,Samsung Galaxy S24,1947.36,USD,Telefonía
+PROD-0903,GoPro Hero 12,729.65,USD,Video
+PROD-0904,Samsung Tab S9,1388.86,USD,Accesorios
+PROD-0905,Asus ROG Phone,934.39,USD,Gaming
+PROD-0906,Samsung Galaxy S24,937.2,USD,Telefonía
+PROD-0907,Asus ROG Phone,516.02,USD,Audio
+PROD-0908,iPhone 15 Pro,23307.53,MXN,Audio
+PROD-0909,Sony PS5,25063.02,MXN,Gaming
+PROD-0910,LG OLED C3,14643.55,MXN,Gaming
+PROD-0911,HP Spectre x360,25846.82,MXN,Wearables
+PROD-0912,Kindle Paperwhite,31919.98,MXN,Video,dato_extra,67
+PROD-0913,Asus ROG Phone,30872.5,MXN,Gaming
+PROD-0914,Bose QC45,984.24,USD,Telefonía
+PROD-0915,Canon EOS R6,1857.73,,Wearables
+PROD-0916,DJI Mini 3 Pro,18552.68,MXN,Fotografía
+PROD-0917,Google Pixel 8,17869.88,MXN,Audio
+PROD-0918,JBL Flip 6,17631.69,MXN,Video
+PROD-0919,Microsoft Surface Pro,305.79,USD,Video
+PROD-0920,JBL Flip 6,20158.08,MXN,Cómputo
+PROD-0921,Lenovo ThinkPad X1,857.29,USD,Audio
+PROD-0922,Samsung Tab S9,1855.96,USD,Wearables
+PROD-0923,MacBook Air M3,1686.65,USD,Gaming
+PROD-0924,Razer Blade 16,5660.14,MXN,Accesorios
+PROD-0925,Dell XPS 15,1530.24,USD,Accesorios
+PROD-0926,Microsoft Surface Pro,1035.37,USD,Wearables
+PROD-0927,Microsoft Surface Pro,9221.07,MXN,Cómputo
+PROD-0928,Bose QC45,19106.69,MXN,Telefonía
+PROD-0929,Razer Blade 16,42112.58,MXN,Cómputo
+PROD-0930,Dell XPS 15,3056.28,MXN,Cómputo
+PROD-0931,Sony PS5,null,MXN,Audio
+PROD-0932,Samsung Galaxy S24,329.81,USD,Cómputo
+PROD-0933,HP Spectre x360,817.99,USD,Audio
+PROD-0934,iPad Pro 12.9,2422.08,USD,Video
+PROD-0935,Razer Blade 16,1784.26,USD,Accesorios
+PROD-0936,iPad Pro 12.9,22173.72,MXN,Accesorios
+PROD-0937,MacBook Air M3,18417.63,ZZ,Telefonía
+PROD-0938,Sony PS5,32296.34,MXN,Audio
+PROD-0939,Samsung Tab S9,43254.5,MXN,Wearables
+PROD-0940,Sony WH-1000XM5,18698.58,MXN,Telefonía
+PROD-0941,Dell XPS 15,15366.1,MXN,Cómputo
+PROD-0942,Microsoft Surface Pro,21965.91,MXN,Gaming
+PROD-0943,Kindle Paperwhite,19762.83
+PROD-0944,iPhone 15 Pro,1815.23,USD,Cómputo
+PROD-0945,Canon EOS R6,37238.44,MXN,Video
+PROD-0946,Xbox Series X,42507.4,MXN,Telefonía
+PROD-0947,Google Pixel 8,2348.38,USD,Accesorios
+
+PROD-0949,JBL Flip 6,2076.69,USD,Video
+PROD-0950,Sony PS5,2355.44,USD,Cómputo
+PROD-0951,Garmin Fenix 7,43281.5,MXN,Gaming
+PROD-0952,Razer Blade 16,7659.15,MXN,Gaming
+PROD-0953,GoPro Hero 12,17543.81,MXN,Accesorios
+PROD-0954,Huawei MateBook,40822.8,MXN,Gaming
+PROD-0955,Dell XPS 15,1378.01,USD,Fotografía
+PROD-0956,Lenovo ThinkPad X1,16035.95,MXN,Fotografía
+PROD-0957,GoPro Hero 12,1597.86,USD,Telefonía
+PROD-0958,Garmin Fenix 7,6253.32,MXN,Fotografía
+PROD-0959,AirPods Pro 2,1959.46,?,Gaming
+PROD-0960,HP Spectre x360,13025.2,MXN,Audio
+PROD-0961,Samsung Galaxy S24,20293.14,MXN,Gaming
+PROD-0962,iPad Pro 12.9,33565.27
+PROD-0963,Asus ROG Phone,1245.95,USD,Telefonía
+PROD-0964,Sony WH-1000XM5,664.54,USD,Accesorios
+PROD-0965,iPad Pro 12.9,2014.89,USD,Video
+PROD-0966,Lenovo ThinkPad X1,14855.27,MXN,Accesorios
+
+PROD-0968,Xbox Series X,2370.98,USD,Audio
+PROD-0969,HP Spectre x360,2215.86,USD,Fotografía
+PROD-0970,Sony WH-1000XM5,N/A,MXN,Video
+PROD-0971,Asus ROG Phone,668.9,USD,Video
+PROD-0972,LG OLED C3,#REF!,USD,Accesorios
+PROD-0973,GoPro Hero 12,41873.1,MXN,Telefonía
+
+PROD-0975,Canon EOS R6,29758.59,MXN,Video
+PROD-0976,Garmin Fenix 7,42069.65,MXN,Audio
+PROD-0977,DJI Mini 3 Pro,35406.09,MXN,Audio
+PROD-0978,DJI Mini 3 Pro,2136.43,USD,Telefonía
+PROD-0979,iPhone 15 Pro,30239.88,MXN,Gaming
+PROD-0980,Microsoft Surface Pro,2466.94,USD,Gaming
+PROD-0981,AirPods Pro 2,42454.86,MXN,Audio
+PROD-0982,Dell XPS 15,2952.88,MXN,Video
+PROD-0983,MacBook Air M3,1625.81
+PROD-0984,MacBook Air M3,28499.39,MXN,Fotografía
+PROD-0985,Bose QC45,5714.94,MXN,Video
+PROD-0986,Microsoft Surface Pro,693.88,USD,Fotografía
+PROD-0987,Microsoft Surface Pro,41118.59,MXN,Video
+PROD-0988,Dell XPS 15,684.65,USD,Wearables
+PROD-0989,Bose QC45,36497.75,MXN,Accesorios
+PROD-0990,Samsung Galaxy S24,6807.47,MXN,Accesorios
+PROD-0991,AirPods Pro 2,40447.66,MXN,Audio
+PROD-0992,LG OLED C3,5082.09,MXN,Cómputo,dato_extra,37
+PROD-0993,Google Pixel 8,783.0,USD,Video
+PROD-0994,Nintendo Switch OLED,576.3,?,Gaming
+PROD-0995,Dell XPS 15,42256.57,MXN,Cómputo
+PROD-0996,Sony WH-1000XM5,780.66,USD,Video
+PROD-0997,Kindle Paperwhite,20218.89,MXN,Accesorios
+PROD-0998,Canon EOS R6,34329.97,MXN,Wearables
+PROD-0999,iPad Pro 12.9,9881.4,MXN,Telefonía
+PROD-1000,Huawei MateBook,5530.82,MXN,Telefonía

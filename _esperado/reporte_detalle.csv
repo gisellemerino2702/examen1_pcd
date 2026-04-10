@@ -1,0 +1,891 @@
+sku,nombre,categoria,precio_mxn,rango_precio
+PROD-0002,Xbox Series X,Wearables,24827.60,Premium
+PROD-0003,Huawei MateBook,Wearables,18055.10,Premium
+PROD-0004,LG OLED C3,Audio,35905.71,Lujo
+PROD-0005,Bose QC45,Telefonía,3911.26,Accesible
+PROD-0006,Dell XPS 15,Wearables,16799.43,Premium
+PROD-0007,Canon EOS R6,Gaming,8947.40,Medio
+PROD-0008,Razer Blade 16,Wearables,8541.29,Medio
+PROD-0009,MacBook Air M3,Fotografía,11581.40,Medio
+PROD-0010,Asus ROG Phone,Accesorios,3257.76,Accesible
+PROD-0011,Razer Blade 16,Audio,17901.27,Premium
+PROD-0012,Razer Blade 16,Gaming,41060.83,Lujo
+PROD-0013,JBL Flip 6,Wearables,8167.96,Medio
+PROD-0014,Samsung Tab S9,Fotografía,25111.62,Premium
+PROD-0015,Samsung Tab S9,Cómputo,34623.40,Lujo
+PROD-0016,Sony WH-1000XM5,Cómputo,25816.53,Premium
+PROD-0017,Nintendo Switch OLED,Accesorios,27728.75,Premium
+PROD-0018,HP Spectre x360,Audio,7407.05,Medio
+PROD-0019,AirPods Pro 2,Gaming,40932.69,Lujo
+PROD-0021,MacBook Air M3,Video,6428.69,Medio
+PROD-0022,Microsoft Surface Pro,Telefonía,17194.62,Premium
+PROD-0023,Asus ROG Phone,Wearables,1122.10,Económico
+PROD-0024,AirPods Pro 2,Wearables,9337.69,Medio
+PROD-0025,Microsoft Surface Pro,Fotografía,36572.77,Lujo
+PROD-0026,Huawei MateBook,Video,42190.51,Lujo
+PROD-0027,Xbox Series X,Fotografía,38387.00,Lujo
+PROD-0028,Samsung Tab S9,Accesorios,11847.85,Medio
+PROD-0029,AirPods Pro 2,Cómputo,3565.98,Accesible
+PROD-0030,Xbox Series X,Fotografía,7442.05,Medio
+PROD-0031,Apple Watch Ultra,Accesorios,11088.04,Medio
+PROD-0032,Apple Watch Ultra,Fotografía,11238.50,Medio
+PROD-0033,Bose QC45,Cómputo,24921.75,Premium
+PROD-0034,Huawei MateBook,Audio,21983.24,Premium
+PROD-0035,Nintendo Switch OLED,Cómputo,24876.60,Premium
+PROD-0036,Google Pixel 8,Wearables,14755.47,Premium
+PROD-0037,DJI Mini 3 Pro,Video,17728.11,Premium
+PROD-0038,Apple Watch Ultra,Fotografía,14226.10,Medio
+PROD-0039,iPad Pro 12.9,Wearables,5193.65,Medio
+PROD-0040,AirPods Pro 2,Video,1953.88,Accesible
+PROD-0041,Xbox Series X,Fotografía,26333.65,Premium
+PROD-0042,Huawei MateBook,Wearables,35716.80,Lujo
+PROD-0043,GoPro Hero 12,Video,945.83,Económico
+PROD-0044,Garmin Fenix 7,Audio,8653.40,Medio
+PROD-0045,Lenovo ThinkPad X1,Accesorios,23812.42,Premium
+PROD-0046,MacBook Air M3,Telefonía,20781.42,Premium
+PROD-0047,Apple Watch Ultra,Cómputo,3047.10,Accesible
+PROD-0048,Sony WH-1000XM5,Wearables,26814.49,Premium
+PROD-0049,Sony PS5,Wearables,16901.85,Premium
+PROD-0052,Garmin Fenix 7,Fotografía,16920.58,Premium
+PROD-0053,Google Pixel 8,Cómputo,28795.04,Premium
+PROD-0054,iPhone 15 Pro,Cómputo,11842.68,Medio
+PROD-0056,HP Spectre x360,Wearables,17710.35,Premium
+PROD-0057,AirPods Pro 2,Wearables,6563.90,Medio
+PROD-0058,Samsung Tab S9,Gaming,24461.62,Premium
+PROD-0059,DJI Mini 3 Pro,Accesorios,5285.55,Medio
+PROD-0060,Dell XPS 15,Gaming,20492.15,Premium
+PROD-0061,LG OLED C3,Fotografía,12465.60,Medio
+PROD-0062,Sony WH-1000XM5,Fotografía,33502.00,Lujo
+PROD-0063,GoPro Hero 12,Fotografía,39090.80,Lujo
+PROD-0064,Lenovo ThinkPad X1,Video,36133.12,Lujo
+PROD-0065,HP Spectre x360,Gaming,6877.06,Medio
+PROD-0066,HP Spectre x360,Telefonía,22625.40,Premium
+PROD-0068,MacBook Air M3,Audio,12641.12,Medio
+PROD-0069,Sony WH-1000XM5,Audio,21869.79,Premium
+PROD-0070,Garmin Fenix 7,Fotografía,10781.40,Medio
+PROD-0071,Razer Blade 16,Video,7846.33,Medio
+PROD-0072,Bose QC45,Accesorios,21354.03,Premium
+PROD-0073,Samsung Galaxy S24,Gaming,4009.33,Accesible
+PROD-0074,GoPro Hero 12,Accesorios,40035.14,Lujo
+PROD-0075,Samsung Galaxy S24,Gaming,43900.20,Lujo
+PROD-0076,Razer Blade 16,Fotografía,22110.90,Premium
+PROD-0077,LG OLED C3,Accesorios,21282.51,Premium
+PROD-0078,HP Spectre x360,Telefonía,5858.47,Medio
+PROD-0079,GoPro Hero 12,Video,16313.68,Premium
+PROD-0080,Fitbit Sense 2,Gaming,27738.38,Premium
+PROD-0081,DJI Mini 3 Pro,Telefonía,31687.95,Lujo
+PROD-0082,Microsoft Surface Pro,Audio,38512.25,Lujo
+PROD-0083,Sony WH-1000XM5,Gaming,27063.36,Premium
+PROD-0084,HP Spectre x360,Gaming,7168.23,Medio
+PROD-0086,iPhone 15 Pro,Video,25510.97,Premium
+PROD-0087,Fitbit Sense 2,Fotografía,40380.20,Lujo
+PROD-0088,Garmin Fenix 7,Cómputo,25674.25,Premium
+PROD-0089,Samsung Tab S9,Telefonía,15713.42,Premium
+PROD-0090,Xbox Series X,Video,17720.16,Premium
+PROD-0091,Samsung Tab S9,Audio,4125.27,Accesible
+PROD-0092,GoPro Hero 12,Audio,29203.12,Premium
+PROD-0093,Kindle Paperwhite,Video,3886.20,Accesible
+PROD-0095,Canon EOS R6,Wearables,12537.24,Medio
+PROD-0096,Garmin Fenix 7,Wearables,21386.92,Premium
+PROD-0097,iPad Pro 12.9,Wearables,30055.43,Premium
+PROD-0098,AirPods Pro 2,Gaming,16150.52,Premium
+PROD-0099,Nintendo Switch OLED,Fotografía,17933.83,Premium
+PROD-0100,Xbox Series X,Fotografía,35257.96,Lujo
+PROD-0101,Kindle Paperwhite,Video,37987.95,Lujo
+PROD-0102,Asus ROG Phone,Audio,24305.97,Premium
+PROD-0103,Apple Watch Ultra,Fotografía,6571.08,Medio
+PROD-0104,GoPro Hero 12,Wearables,18480.11,Premium
+PROD-0105,Garmin Fenix 7,Accesorios,38678.90,Lujo
+PROD-0106,iPad Pro 12.9,Gaming,18205.23,Premium
+PROD-0107,JBL Flip 6,Gaming,5926.02,Medio
+PROD-0108,HP Spectre x360,Gaming,10448.27,Medio
+PROD-0110,Dell XPS 15,Cómputo,17778.55,Premium
+PROD-0111,iPad Pro 12.9,Accesorios,28291.90,Premium
+PROD-0112,Samsung Galaxy S24,Audio,35986.12,Lujo
+PROD-0114,DJI Mini 3 Pro,Audio,34746.17,Lujo
+PROD-0115,Lenovo ThinkPad X1,Cómputo,25800.25,Premium
+PROD-0116,Samsung Tab S9,Cómputo,32760.21,Lujo
+PROD-0117,Kindle Paperwhite,Telefonía,11926.79,Medio
+PROD-0118,Sony WH-1000XM5,Gaming,16932.30,Premium
+PROD-0119,Garmin Fenix 7,Wearables,12082.40,Medio
+PROD-0120,Bose QC45,Telefonía,34911.78,Lujo
+PROD-0121,Huawei MateBook,Cómputo,12047.70,Medio
+PROD-0122,Canon EOS R6,Fotografía,1672.65,Accesible
+PROD-0123,Razer Blade 16,Telefonía,3442.07,Accesible
+PROD-0124,Sony PS5,Accesorios,11547.99,Medio
+PROD-0126,Google Pixel 8,Accesorios,7401.52,Medio
+PROD-0127,Apple Watch Ultra,Video,30166.33,Lujo
+PROD-0128,Nintendo Switch OLED,Accesorios,3757.44,Accesible
+PROD-0129,MacBook Air M3,Cómputo,18613.00,Premium
+PROD-0130,Dell XPS 15,Wearables,5532.62,Medio
+PROD-0131,Asus ROG Phone,Telefonía,23814.65,Premium
+PROD-0133,Fitbit Sense 2,Audio,7803.10,Medio
+PROD-0134,Samsung Galaxy S24,Cómputo,35406.95,Lujo
+PROD-0136,Sony WH-1000XM5,Cómputo,31501.97,Lujo
+PROD-0138,Nintendo Switch OLED,Accesorios,11909.62,Medio
+PROD-0139,GoPro Hero 12,Audio,19005.31,Premium
+PROD-0140,Razer Blade 16,Gaming,4124.35,Accesible
+PROD-0143,Microsoft Surface Pro,Fotografía,25666.73,Premium
+PROD-0144,iPhone 15 Pro,Fotografía,4158.22,Accesible
+PROD-0146,Bose QC45,Audio,42885.85,Lujo
+PROD-0147,iPhone 15 Pro,Video,28494.55,Premium
+PROD-0148,Garmin Fenix 7,Fotografía,19902.55,Premium
+PROD-0149,iPhone 15 Pro,Cómputo,3816.22,Accesible
+PROD-0150,Fitbit Sense 2,Audio,30991.45,Lujo
+PROD-0151,Garmin Fenix 7,Fotografía,40352.02,Lujo
+PROD-0152,Fitbit Sense 2,Telefonía,14638.49,Medio
+PROD-0153,Sony WH-1000XM5,Video,33236.84,Lujo
+PROD-0154,Lenovo ThinkPad X1,Gaming,1119.65,Económico
+PROD-0155,Samsung Galaxy S24,Gaming,33914.30,Lujo
+PROD-0157,Sony PS5,Cómputo,13518.75,Medio
+PROD-0158,Fitbit Sense 2,Cómputo,39277.52,Lujo
+PROD-0159,Dell XPS 15,Cómputo,41835.68,Lujo
+PROD-0160,Razer Blade 16,Cómputo,20439.12,Premium
+PROD-0161,MacBook Air M3,Video,10251.15,Medio
+PROD-0162,Canon EOS R6,Wearables,33696.60,Lujo
+PROD-0163,Apple Watch Ultra,Wearables,1782.88,Accesible
+PROD-0164,Razer Blade 16,Gaming,5741.45,Medio
+PROD-0165,Sony PS5,Cómputo,16667.17,Premium
+PROD-0166,Dell XPS 15,Gaming,26399.82,Premium
+PROD-0167,Apple Watch Ultra,Wearables,27222.82,Premium
+PROD-0168,Sony PS5,Video,41846.70,Lujo
+PROD-0169,Sony PS5,Video,33260.73,Lujo
+PROD-0170,Sony PS5,Cómputo,1498.70,Accesible
+PROD-0171,HP Spectre x360,Cómputo,14939.75,Premium
+PROD-0172,DJI Mini 3 Pro,Accesorios,34438.40,Lujo
+PROD-0173,Canon EOS R6,Gaming,11402.86,Medio
+PROD-0174,Kindle Paperwhite,Video,14424.88,Medio
+PROD-0176,Lenovo ThinkPad X1,Video,27743.27,Premium
+PROD-0177,Dell XPS 15,Fotografía,16432.15,Premium
+PROD-0178,Asus ROG Phone,Audio,14751.27,Premium
+PROD-0179,Fitbit Sense 2,Video,41769.85,Lujo
+PROD-0181,LG OLED C3,Accesorios,31241.88,Lujo
+PROD-0182,Bose QC45,Wearables,37739.28,Lujo
+PROD-0183,DJI Mini 3 Pro,Accesorios,31443.17,Lujo
+PROD-0184,Xbox Series X,Video,774.38,Económico
+PROD-0185,JBL Flip 6,Cómputo,9206.33,Medio
+PROD-0186,JBL Flip 6,Accesorios,42323.93,Lujo
+PROD-0187,DJI Mini 3 Pro,Accesorios,19059.78,Premium
+PROD-0189,JBL Flip 6,Telefonía,25472.61,Premium
+PROD-0192,GoPro Hero 12,Audio,22637.47,Premium
+PROD-0193,Microsoft Surface Pro,Wearables,23370.05,Premium
+PROD-0194,Sony WH-1000XM5,Video,8707.89,Medio
+PROD-0195,Microsoft Surface Pro,Video,38929.98,Lujo
+PROD-0196,LG OLED C3,Audio,12846.23,Medio
+PROD-0197,Kindle Paperwhite,Gaming,40080.42,Lujo
+PROD-0198,HP Spectre x360,Wearables,7147.53,Medio
+PROD-0199,Samsung Galaxy S24,Fotografía,3936.18,Accesible
+PROD-0200,AirPods Pro 2,Accesorios,38989.95,Lujo
+PROD-0201,Huawei MateBook,Fotografía,36127.21,Lujo
+PROD-0202,AirPods Pro 2,Audio,20716.96,Premium
+PROD-0203,Xbox Series X,Fotografía,7645.66,Medio
+PROD-0204,Sony PS5,Video,22839.42,Premium
+PROD-0206,MacBook Air M3,Audio,21370.31,Premium
+PROD-0207,DJI Mini 3 Pro,Cómputo,38963.53,Lujo
+PROD-0209,iPhone 15 Pro,Accesorios,8468.25,Medio
+PROD-0210,Kindle Paperwhite,Audio,30792.63,Lujo
+PROD-0211,AirPods Pro 2,Wearables,39157.12,Lujo
+PROD-0212,Razer Blade 16,Telefonía,31436.83,Lujo
+PROD-0213,Microsoft Surface Pro,Cómputo,22788.19,Premium
+PROD-0214,Samsung Tab S9,Video,31602.90,Lujo
+PROD-0215,Samsung Tab S9,Accesorios,20353.38,Premium
+PROD-0216,Samsung Galaxy S24,Video,637.92,Económico
+PROD-0217,Fitbit Sense 2,Video,10867.33,Medio
+PROD-0218,Apple Watch Ultra,Audio,16701.61,Premium
+PROD-0219,Sony WH-1000XM5,Audio,42221.03,Lujo
+PROD-0220,AirPods Pro 2,Cómputo,41757.32,Lujo
+PROD-0221,Canon EOS R6,Fotografía,25203.49,Premium
+PROD-0223,Apple Watch Ultra,Video,24039.92,Premium
+PROD-0224,Huawei MateBook,Telefonía,43606.67,Lujo
+PROD-0225,AirPods Pro 2,Telefonía,36824.72,Lujo
+PROD-0226,iPhone 15 Pro,Fotografía,14995.45,Premium
+PROD-0227,DJI Mini 3 Pro,Audio,564.67,Económico
+PROD-0228,JBL Flip 6,Wearables,32206.67,Lujo
+PROD-0229,DJI Mini 3 Pro,Audio,38073.70,Lujo
+PROD-0230,Xbox Series X,Audio,3405.15,Accesible
+PROD-0231,Xbox Series X,Cómputo,15118.07,Premium
+PROD-0232,Apple Watch Ultra,Fotografía,38984.05,Lujo
+PROD-0233,Sony PS5,Gaming,12459.65,Medio
+PROD-0234,AirPods Pro 2,Accesorios,27591.73,Premium
+PROD-0235,Lenovo ThinkPad X1,Video,43104.43,Lujo
+PROD-0236,Canon EOS R6,Audio,29688.58,Premium
+PROD-0237,Samsung Tab S9,Video,11402.30,Medio
+PROD-0238,Garmin Fenix 7,Telefonía,11520.75,Medio
+PROD-0239,Bose QC45,Telefonía,21603.23,Premium
+PROD-0240,AirPods Pro 2,Wearables,1984.45,Accesible
+PROD-0241,Apple Watch Ultra,Video,10644.96,Medio
+PROD-0242,Nintendo Switch OLED,Wearables,13772.15,Medio
+PROD-0243,HP Spectre x360,Audio,36561.94,Lujo
+PROD-0245,Razer Blade 16,Telefonía,39338.51,Lujo
+PROD-0246,AirPods Pro 2,Fotografía,37354.24,Lujo
+PROD-0248,Google Pixel 8,Cómputo,21174.46,Premium
+PROD-0249,Fitbit Sense 2,Telefonía,10670.99,Medio
+PROD-0250,Xbox Series X,Telefonía,20958.10,Premium
+PROD-0251,LG OLED C3,Fotografía,31865.51,Lujo
+PROD-0252,Sony PS5,Video,4691.40,Accesible
+PROD-0254,Dell XPS 15,Audio,26434.97,Premium
+PROD-0255,Samsung Tab S9,Fotografía,15361.85,Premium
+PROD-0256,Xbox Series X,Gaming,3734.88,Accesible
+PROD-0257,Apple Watch Ultra,Accesorios,41498.17,Lujo
+PROD-0259,Fitbit Sense 2,Telefonía,26851.12,Premium
+PROD-0260,Lenovo ThinkPad X1,Video,37683.80,Lujo
+PROD-0261,GoPro Hero 12,Fotografía,38224.72,Lujo
+PROD-0262,MacBook Air M3,Gaming,35449.00,Lujo
+PROD-0263,iPad Pro 12.9,Fotografía,17230.67,Premium
+PROD-0264,Xbox Series X,Accesorios,13513.33,Medio
+PROD-0265,GoPro Hero 12,Wearables,31462.20,Lujo
+PROD-0268,Samsung Tab S9,Audio,16069.90,Premium
+PROD-0269,Sony WH-1000XM5,Wearables,26522.57,Premium
+PROD-0270,Razer Blade 16,Video,43861.52,Lujo
+PROD-0272,Apple Watch Ultra,Video,3231.77,Accesible
+PROD-0273,Samsung Galaxy S24,Accesorios,36791.30,Lujo
+PROD-0274,Sony PS5,Wearables,24924.03,Premium
+PROD-0275,Nintendo Switch OLED,Audio,28138.25,Premium
+PROD-0276,Samsung Galaxy S24,Telefonía,4162.47,Accesible
+PROD-0277,Microsoft Surface Pro,Wearables,33820.32,Lujo
+PROD-0279,MacBook Air M3,Cómputo,5044.20,Medio
+PROD-0281,Nintendo Switch OLED,Video,11051.08,Medio
+PROD-0282,Google Pixel 8,Telefonía,2158.00,Accesible
+PROD-0283,JBL Flip 6,Fotografía,18189.57,Premium
+PROD-0284,iPhone 15 Pro,Accesorios,44408.71,Lujo
+PROD-0285,DJI Mini 3 Pro,Video,42502.36,Lujo
+PROD-0286,Samsung Galaxy S24,Telefonía,1766.62,Accesible
+PROD-0287,LG OLED C3,Telefonía,17925.42,Premium
+PROD-0288,DJI Mini 3 Pro,Fotografía,11063.50,Medio
+PROD-0289,iPad Pro 12.9,Gaming,20201.07,Premium
+PROD-0290,Xbox Series X,Accesorios,40013.40,Lujo
+PROD-0291,Razer Blade 16,Video,1218.88,Accesible
+PROD-0292,Nintendo Switch OLED,Fotografía,18412.45,Premium
+PROD-0293,Microsoft Surface Pro,Cómputo,29521.10,Premium
+PROD-0295,Fitbit Sense 2,Audio,44109.64,Lujo
+PROD-0296,AirPods Pro 2,Gaming,24151.05,Premium
+PROD-0297,Apple Watch Ultra,Audio,762.02,Económico
+PROD-0298,Canon EOS R6,Telefonía,8544.90,Medio
+PROD-0299,JBL Flip 6,Audio,17832.84,Premium
+PROD-0300,Apple Watch Ultra,Audio,33501.16,Lujo
+PROD-0301,Samsung Tab S9,Gaming,15228.50,Premium
+PROD-0302,Nintendo Switch OLED,Telefonía,14807.10,Premium
+PROD-0303,Apple Watch Ultra,Fotografía,32590.08,Lujo
+PROD-0304,AirPods Pro 2,Video,5796.88,Medio
+PROD-0305,Kindle Paperwhite,Accesorios,1140.48,Accesible
+PROD-0306,AirPods Pro 2,Wearables,2436.88,Accesible
+PROD-0307,Sony WH-1000XM5,Fotografía,22022.70,Premium
+PROD-0308,Canon EOS R6,Telefonía,18265.24,Premium
+PROD-0310,Apple Watch Ultra,Wearables,43396.50,Lujo
+PROD-0312,iPad Pro 12.9,Audio,36360.14,Lujo
+PROD-0313,Xbox Series X,Fotografía,36019.07,Lujo
+PROD-0314,Sony PS5,Accesorios,14169.58,Medio
+PROD-0315,AirPods Pro 2,Gaming,30430.75,Lujo
+PROD-0316,LG OLED C3,Video,5474.70,Medio
+PROD-0317,MacBook Air M3,Video,5012.53,Medio
+PROD-0318,DJI Mini 3 Pro,Telefonía,33891.72,Lujo
+PROD-0319,MacBook Air M3,Cómputo,22217.11,Premium
+PROD-0320,Bose QC45,Gaming,43407.52,Lujo
+PROD-0321,Lenovo ThinkPad X1,Fotografía,13165.91,Medio
+PROD-0322,Samsung Tab S9,Audio,6158.25,Medio
+PROD-0323,Xbox Series X,Fotografía,33110.96,Lujo
+PROD-0324,Canon EOS R6,Gaming,27748.35,Premium
+PROD-0325,MacBook Air M3,Accesorios,40671.77,Lujo
+PROD-0326,Garmin Fenix 7,Fotografía,15689.90,Premium
+PROD-0327,Google Pixel 8,Gaming,23356.95,Premium
+PROD-0328,GoPro Hero 12,Telefonía,34132.88,Lujo
+PROD-0329,Apple Watch Ultra,Accesorios,9207.10,Medio
+PROD-0330,LG OLED C3,Fotografía,23732.10,Premium
+PROD-0331,Samsung Galaxy S24,Audio,1375.27,Accesible
+PROD-0332,Fitbit Sense 2,Cómputo,11107.95,Medio
+PROD-0333,DJI Mini 3 Pro,Audio,44434.00,Lujo
+PROD-0334,DJI Mini 3 Pro,Audio,35274.77,Lujo
+PROD-0336,Nintendo Switch OLED,Gaming,40161.97,Lujo
+PROD-0337,iPhone 15 Pro,Video,7224.70,Medio
+PROD-0338,Sony PS5,Video,18979.62,Premium
+PROD-0339,AirPods Pro 2,Audio,33845.70,Lujo
+PROD-0340,Dell XPS 15,Accesorios,42729.81,Lujo
+PROD-0341,JBL Flip 6,Video,12110.01,Medio
+PROD-0342,Razer Blade 16,Accesorios,5096.70,Medio
+PROD-0343,AirPods Pro 2,Audio,28139.22,Premium
+PROD-0344,Bose QC45,Cómputo,18285.74,Premium
+PROD-0345,JBL Flip 6,Video,37696.05,Lujo
+PROD-0346,iPad Pro 12.9,Audio,22824.76,Premium
+PROD-0347,Nintendo Switch OLED,Gaming,11189.85,Medio
+PROD-0348,Google Pixel 8,Video,37714.38,Lujo
+PROD-0349,JBL Flip 6,Cómputo,11871.12,Medio
+PROD-0350,Garmin Fenix 7,Accesorios,15339.50,Premium
+PROD-0351,Microsoft Surface Pro,Fotografía,37955.92,Lujo
+PROD-0352,Asus ROG Phone,Fotografía,32217.76,Lujo
+PROD-0353,iPhone 15 Pro,Fotografía,22306.90,Premium
+PROD-0354,Huawei MateBook,Fotografía,27227.55,Premium
+PROD-0355,Garmin Fenix 7,Video,284.03,Económico
+PROD-0356,Nintendo Switch OLED,Video,10992.81,Medio
+PROD-0357,Huawei MateBook,Gaming,5886.40,Medio
+PROD-0358,Microsoft Surface Pro,Accesorios,43076.04,Lujo
+PROD-0359,Garmin Fenix 7,Fotografía,35032.38,Lujo
+PROD-0360,iPhone 15 Pro,Fotografía,25886.88,Premium
+PROD-0361,Kindle Paperwhite,Telefonía,3919.12,Accesible
+PROD-0362,Apple Watch Ultra,Wearables,14964.42,Premium
+PROD-0363,Sony PS5,Audio,30983.40,Lujo
+PROD-0364,Microsoft Surface Pro,Fotografía,35310.52,Lujo
+PROD-0365,Lenovo ThinkPad X1,Gaming,41904.28,Lujo
+PROD-0367,Bose QC45,Video,41371.18,Lujo
+PROD-0368,Nintendo Switch OLED,Fotografía,22534.61,Premium
+PROD-0369,Apple Watch Ultra,Wearables,4279.62,Accesible
+PROD-0370,Sony PS5,Wearables,40640.41,Lujo
+PROD-0371,Kindle Paperwhite,Fotografía,17696.53,Premium
+PROD-0372,Razer Blade 16,Gaming,1060.15,Económico
+PROD-0374,Kindle Paperwhite,Audio,21609.64,Premium
+PROD-0375,Garmin Fenix 7,Gaming,15444.84,Premium
+PROD-0376,Lenovo ThinkPad X1,Telefonía,12563.07,Medio
+PROD-0377,Canon EOS R6,Fotografía,25394.25,Premium
+PROD-0378,Microsoft Surface Pro,Fotografía,5435.82,Medio
+PROD-0379,Kindle Paperwhite,Gaming,25755.97,Premium
+PROD-0381,Samsung Tab S9,Telefonía,8156.57,Medio
+PROD-0382,Fitbit Sense 2,Audio,39751.95,Lujo
+PROD-0383,GoPro Hero 12,Audio,37808.33,Lujo
+PROD-0384,HP Spectre x360,Audio,43343.65,Lujo
+PROD-0386,Garmin Fenix 7,Video,11600.40,Medio
+PROD-0387,Asus ROG Phone,Audio,20782.47,Premium
+PROD-0388,DJI Mini 3 Pro,Cómputo,32554.72,Lujo
+PROD-0389,iPad Pro 12.9,Telefonía,35726.01,Lujo
+PROD-0390,Huawei MateBook,Cómputo,20665.65,Premium
+PROD-0392,Dell XPS 15,Fotografía,5739.30,Medio
+PROD-0393,Sony WH-1000XM5,Audio,26662.65,Premium
+PROD-0394,Nintendo Switch OLED,Telefonía,24723.12,Premium
+PROD-0395,Huawei MateBook,Accesorios,21565.60,Premium
+PROD-0396,GoPro Hero 12,Fotografía,15625.22,Premium
+PROD-0397,JBL Flip 6,Accesorios,21884.56,Premium
+PROD-0398,Xbox Series X,Cómputo,34562.50,Lujo
+PROD-0399,iPad Pro 12.9,Accesorios,26537.53,Premium
+PROD-0400,iPad Pro 12.9,Audio,27497.79,Premium
+PROD-0401,iPad Pro 12.9,Telefonía,41743.28,Lujo
+PROD-0402,GoPro Hero 12,Accesorios,340.35,Económico
+PROD-0403,Microsoft Surface Pro,Fotografía,25856.25,Premium
+PROD-0404,JBL Flip 6,Wearables,35082.30,Lujo
+PROD-0405,Samsung Tab S9,Accesorios,28715.68,Premium
+PROD-0406,MacBook Air M3,Telefonía,24751.94,Premium
+PROD-0407,Xbox Series X,Video,11049.05,Medio
+PROD-0408,JBL Flip 6,Accesorios,33887.70,Lujo
+PROD-0409,Sony WH-1000XM5,Telefonía,5950.58,Medio
+PROD-0410,Samsung Galaxy S24,Accesorios,28721.55,Premium
+PROD-0411,iPad Pro 12.9,Cómputo,15819.61,Premium
+PROD-0412,Microsoft Surface Pro,Telefonía,14663.91,Medio
+PROD-0413,Asus ROG Phone,Wearables,6894.48,Medio
+PROD-0416,Asus ROG Phone,Telefonía,42480.48,Lujo
+PROD-0418,DJI Mini 3 Pro,Telefonía,11563.65,Medio
+PROD-0420,GoPro Hero 12,Gaming,24142.70,Premium
+PROD-0421,Garmin Fenix 7,Audio,3704.05,Accesible
+PROD-0422,Google Pixel 8,Video,10084.83,Medio
+PROD-0423,Kindle Paperwhite,Accesorios,33592.65,Lujo
+PROD-0424,Microsoft Surface Pro,Accesorios,38848.60,Lujo
+PROD-0425,HP Spectre x360,Gaming,3442.25,Accesible
+PROD-0426,Dell XPS 15,Gaming,14911.40,Premium
+PROD-0427,Sony PS5,Accesorios,33247.55,Lujo
+PROD-0428,Huawei MateBook,Video,34068.06,Lujo
+PROD-0431,Fitbit Sense 2,Accesorios,21150.85,Premium
+PROD-0432,Razer Blade 16,Gaming,43101.80,Lujo
+PROD-0433,HP Spectre x360,Audio,35106.92,Lujo
+PROD-0434,LG OLED C3,Video,19623.62,Premium
+PROD-0435,Microsoft Surface Pro,Accesorios,9106.12,Medio
+PROD-0437,Fitbit Sense 2,Cómputo,44692.04,Lujo
+PROD-0438,GoPro Hero 12,Telefonía,12270.30,Medio
+PROD-0440,Huawei MateBook,Video,30775.15,Lujo
+PROD-0442,Samsung Galaxy S24,Audio,13995.56,Medio
+PROD-0443,Bose QC45,Video,1562.18,Accesible
+PROD-0444,AirPods Pro 2,Gaming,21100.62,Premium
+PROD-0445,Lenovo ThinkPad X1,Audio,24993.46,Premium
+PROD-0446,Huawei MateBook,Audio,20739.25,Premium
+PROD-0447,iPhone 15 Pro,Audio,12771.67,Medio
+PROD-0448,Google Pixel 8,Video,5716.31,Medio
+PROD-0450,Samsung Galaxy S24,Audio,5429.60,Medio
+PROD-0451,iPad Pro 12.9,Video,25794.52,Premium
+PROD-0452,iPad Pro 12.9,Cómputo,33547.09,Lujo
+PROD-0453,iPad Pro 12.9,Telefonía,28842.75,Premium
+PROD-0454,JBL Flip 6,Gaming,16947.52,Premium
+PROD-0455,Garmin Fenix 7,Cómputo,27266.30,Premium
+PROD-0456,GoPro Hero 12,Video,9009.35,Medio
+PROD-0457,Bose QC45,Wearables,15751.93,Premium
+PROD-0458,Sony PS5,Telefonía,36839.08,Lujo
+PROD-0459,Sony WH-1000XM5,Fotografía,7539.07,Medio
+PROD-0460,Sony WH-1000XM5,Fotografía,28712.60,Premium
+PROD-0461,Nintendo Switch OLED,Video,24993.67,Premium
+PROD-0462,Canon EOS R6,Cómputo,14084.53,Medio
+PROD-0464,Sony PS5,Telefonía,7737.62,Medio
+PROD-0466,iPad Pro 12.9,Audio,34845.83,Lujo
+PROD-0467,Xbox Series X,Cómputo,18551.29,Premium
+PROD-0468,HP Spectre x360,Cómputo,12915.74,Medio
+PROD-0469,GoPro Hero 12,Fotografía,34744.50,Lujo
+PROD-0470,JBL Flip 6,Audio,24226.30,Premium
+PROD-0471,MacBook Air M3,Wearables,3455.76,Accesible
+PROD-0473,Google Pixel 8,Audio,19987.10,Premium
+PROD-0474,Sony WH-1000XM5,Cómputo,23141.83,Premium
+PROD-0475,Bose QC45,Fotografía,42639.16,Lujo
+PROD-0476,LG OLED C3,Cómputo,4972.45,Medio
+PROD-0477,Asus ROG Phone,Accesorios,7649.43,Medio
+PROD-0478,JBL Flip 6,Telefonía,36870.35,Lujo
+PROD-0479,Samsung Tab S9,Wearables,2820.96,Accesible
+PROD-0480,Bose QC45,Audio,14908.60,Premium
+PROD-0481,Canon EOS R6,Accesorios,6769.00,Medio
+PROD-0482,Sony WH-1000XM5,Video,4384.84,Accesible
+PROD-0483,DJI Mini 3 Pro,Gaming,17708.06,Premium
+PROD-0484,Sony WH-1000XM5,Accesorios,43177.61,Lujo
+PROD-0485,Apple Watch Ultra,Video,27906.55,Premium
+PROD-0486,HP Spectre x360,Gaming,31085.60,Lujo
+PROD-0487,Sony PS5,Wearables,43985.97,Lujo
+PROD-0488,Razer Blade 16,Fotografía,3105.26,Accesible
+PROD-0490,Asus ROG Phone,Audio,34268.77,Lujo
+PROD-0491,HP Spectre x360,Telefonía,15410.48,Premium
+PROD-0492,Microsoft Surface Pro,Telefonía,2483.42,Accesible
+PROD-0493,Sony WH-1000XM5,Wearables,29111.42,Premium
+PROD-0494,MacBook Air M3,Cómputo,27690.57,Premium
+PROD-0495,Sony WH-1000XM5,Gaming,15206.04,Premium
+PROD-0496,Microsoft Surface Pro,Fotografía,3594.55,Accesible
+PROD-0497,Samsung Tab S9,Wearables,21771.46,Premium
+PROD-0498,iPhone 15 Pro,Cómputo,18271.40,Premium
+PROD-0499,Nintendo Switch OLED,Accesorios,15229.12,Premium
+PROD-0500,Microsoft Surface Pro,Video,21239.36,Premium
+PROD-0501,Xbox Series X,Accesorios,16524.21,Premium
+PROD-0502,Microsoft Surface Pro,Cómputo,1902.80,Accesible
+PROD-0503,Kindle Paperwhite,Cómputo,25929.98,Premium
+PROD-0504,Asus ROG Phone,Telefonía,21422.70,Premium
+PROD-0505,iPhone 15 Pro,Audio,2379.52,Accesible
+PROD-0507,Samsung Galaxy S24,Gaming,30996.88,Lujo
+PROD-0509,LG OLED C3,Wearables,12514.15,Medio
+PROD-0510,Nintendo Switch OLED,Cómputo,25039.54,Premium
+PROD-0511,Asus ROG Phone,Audio,5763.45,Medio
+PROD-0512,Xbox Series X,Fotografía,30517.02,Lujo
+PROD-0513,iPad Pro 12.9,Cómputo,29887.82,Premium
+PROD-0514,Razer Blade 16,Gaming,24312.40,Premium
+PROD-0515,Xbox Series X,Accesorios,9915.50,Medio
+PROD-0516,Garmin Fenix 7,Gaming,38696.70,Lujo
+PROD-0517,LG OLED C3,Telefonía,34681.24,Lujo
+PROD-0519,Samsung Galaxy S24,Fotografía,26394.95,Premium
+PROD-0520,GoPro Hero 12,Gaming,31343.56,Lujo
+PROD-0521,Sony WH-1000XM5,Telefonía,237.67,Económico
+PROD-0522,Apple Watch Ultra,Fotografía,7287.70,Medio
+PROD-0523,Sony PS5,Fotografía,950.19,Económico
+PROD-0524,Apple Watch Ultra,Cómputo,30450.00,Lujo
+PROD-0526,Xbox Series X,Video,22503.27,Premium
+PROD-0527,GoPro Hero 12,Fotografía,2707.77,Accesible
+PROD-0529,GoPro Hero 12,Cómputo,28830.20,Premium
+PROD-0530,HP Spectre x360,Gaming,23453.30,Premium
+PROD-0531,Sony PS5,Gaming,37750.47,Lujo
+PROD-0532,iPad Pro 12.9,Audio,32152.58,Lujo
+PROD-0533,AirPods Pro 2,Audio,36398.28,Lujo
+PROD-0534,Dell XPS 15,Telefonía,1741.43,Accesible
+PROD-0535,MacBook Air M3,Video,41057.80,Lujo
+PROD-0536,Dell XPS 15,Cómputo,29805.65,Premium
+PROD-0537,Kindle Paperwhite,Video,20935.77,Premium
+PROD-0538,AirPods Pro 2,Wearables,18610.73,Premium
+PROD-0540,Huawei MateBook,Telefonía,20458.31,Premium
+PROD-0541,Bose QC45,Fotografía,5230.19,Medio
+PROD-0542,Google Pixel 8,Gaming,43498.59,Lujo
+PROD-0543,JBL Flip 6,Telefonía,26875.80,Premium
+PROD-0544,GoPro Hero 12,Accesorios,22133.30,Premium
+PROD-0545,Lenovo ThinkPad X1,Accesorios,40338.79,Lujo
+PROD-0546,Kindle Paperwhite,Wearables,6285.30,Medio
+PROD-0547,Fitbit Sense 2,Gaming,44693.74,Lujo
+PROD-0548,LG OLED C3,Accesorios,37185.75,Lujo
+PROD-0549,LG OLED C3,Fotografía,28752.50,Premium
+PROD-0550,Microsoft Surface Pro,Audio,39162.90,Lujo
+PROD-0551,Samsung Tab S9,Audio,3604.12,Accesible
+PROD-0553,Asus ROG Phone,Fotografía,4811.80,Medio
+PROD-0554,Samsung Tab S9,Video,2502.33,Accesible
+PROD-0555,Bose QC45,Accesorios,31742.06,Lujo
+PROD-0556,DJI Mini 3 Pro,Gaming,32407.72,Lujo
+PROD-0557,iPad Pro 12.9,Gaming,28234.08,Premium
+PROD-0558,Fitbit Sense 2,Cómputo,3531.26,Accesible
+PROD-0559,JBL Flip 6,Fotografía,25075.53,Premium
+PROD-0560,Canon EOS R6,Audio,2633.75,Accesible
+PROD-0561,iPad Pro 12.9,Gaming,21277.02,Premium
+PROD-0562,Microsoft Surface Pro,Gaming,30912.42,Lujo
+PROD-0563,Samsung Galaxy S24,Telefonía,1380.40,Accesible
+PROD-0564,Samsung Galaxy S24,Cómputo,7706.12,Medio
+PROD-0565,Lenovo ThinkPad X1,Accesorios,20819.40,Premium
+PROD-0566,Asus ROG Phone,Fotografía,2961.00,Accesible
+PROD-0567,DJI Mini 3 Pro,Wearables,40020.35,Lujo
+PROD-0568,Nintendo Switch OLED,Audio,36233.71,Lujo
+PROD-0569,JBL Flip 6,Video,29963.13,Premium
+PROD-0570,GoPro Hero 12,Gaming,12572.00,Medio
+PROD-0571,Dell XPS 15,Wearables,25585.65,Premium
+PROD-0572,DJI Mini 3 Pro,Gaming,27458.90,Premium
+PROD-0573,Samsung Tab S9,Audio,21430.85,Premium
+PROD-0574,Lenovo ThinkPad X1,Telefonía,26251.82,Premium
+PROD-0575,GoPro Hero 12,Wearables,40138.73,Lujo
+PROD-0576,Dell XPS 15,Cómputo,37001.45,Lujo
+PROD-0577,Kindle Paperwhite,Fotografía,7710.50,Medio
+PROD-0578,Asus ROG Phone,Audio,36943.20,Lujo
+PROD-0579,DJI Mini 3 Pro,Gaming,10749.34,Medio
+PROD-0580,Samsung Tab S9,Gaming,31055.67,Lujo
+PROD-0581,Samsung Tab S9,Audio,41911.62,Lujo
+PROD-0582,Lenovo ThinkPad X1,Accesorios,2453.37,Accesible
+PROD-0583,AirPods Pro 2,Wearables,29227.10,Premium
+PROD-0584,Fitbit Sense 2,Fotografía,42859.95,Lujo
+PROD-0585,iPad Pro 12.9,Video,6221.95,Medio
+PROD-0586,Canon EOS R6,Video,3131.21,Accesible
+PROD-0587,Google Pixel 8,Video,39173.32,Lujo
+PROD-0588,Huawei MateBook,Cómputo,37450.88,Lujo
+PROD-0589,Sony WH-1000XM5,Wearables,35038.28,Lujo
+PROD-0590,Google Pixel 8,Audio,13495.12,Medio
+PROD-0592,LG OLED C3,Telefonía,22743.53,Premium
+PROD-0593,iPhone 15 Pro,Gaming,23157.84,Premium
+PROD-0594,Asus ROG Phone,Accesorios,40378.28,Lujo
+PROD-0595,Garmin Fenix 7,Telefonía,5888.93,Medio
+PROD-0596,DJI Mini 3 Pro,Audio,40605.21,Lujo
+PROD-0597,Samsung Galaxy S24,Video,14350.70,Medio
+PROD-0598,MacBook Air M3,Video,14420.76,Medio
+PROD-0599,Lenovo ThinkPad X1,Telefonía,34011.60,Lujo
+PROD-0600,Garmin Fenix 7,Telefonía,42723.80,Lujo
+PROD-0601,Apple Watch Ultra,Video,8061.55,Medio
+PROD-0602,Apple Watch Ultra,Cómputo,17189.90,Premium
+PROD-0603,JBL Flip 6,Fotografía,31195.91,Lujo
+PROD-0604,Lenovo ThinkPad X1,Wearables,14622.12,Medio
+PROD-0605,Apple Watch Ultra,Telefonía,13237.43,Medio
+PROD-0606,Huawei MateBook,Audio,30027.48,Premium
+PROD-0607,Huawei MateBook,Accesorios,38766.68,Lujo
+PROD-0608,Samsung Tab S9,Fotografía,19714.45,Premium
+PROD-0610,GoPro Hero 12,Accesorios,38832.68,Lujo
+PROD-0611,Fitbit Sense 2,Fotografía,31298.75,Lujo
+PROD-0612,Sony WH-1000XM5,Video,44143.72,Lujo
+PROD-0613,HP Spectre x360,Gaming,42154.88,Lujo
+PROD-0614,Sony WH-1000XM5,Video,27055.88,Premium
+PROD-0616,Asus ROG Phone,Telefonía,14477.92,Medio
+PROD-0617,Apple Watch Ultra,Accesorios,17313.45,Premium
+PROD-0618,Kindle Paperwhite,Telefonía,24797.50,Premium
+PROD-0619,Apple Watch Ultra,Accesorios,9632.03,Medio
+PROD-0620,MacBook Air M3,Fotografía,16458.05,Premium
+PROD-0621,Huawei MateBook,Audio,25638.99,Premium
+PROD-0622,Microsoft Surface Pro,Fotografía,33060.12,Lujo
+PROD-0623,Canon EOS R6,Audio,15496.95,Premium
+PROD-0624,Sony PS5,Video,24517.45,Premium
+PROD-0625,Razer Blade 16,Video,15195.60,Premium
+PROD-0626,Dell XPS 15,Fotografía,15272.77,Premium
+PROD-0627,LG OLED C3,Fotografía,30463.83,Lujo
+PROD-0628,iPhone 15 Pro,Accesorios,32100.77,Lujo
+PROD-0629,LG OLED C3,Gaming,30926.89,Lujo
+PROD-0630,Fitbit Sense 2,Cómputo,2809.28,Accesible
+PROD-0631,Huawei MateBook,Fotografía,36490.12,Lujo
+PROD-0632,HP Spectre x360,Accesorios,3685.53,Accesible
+PROD-0633,MacBook Air M3,Audio,5441.80,Medio
+PROD-0634,AirPods Pro 2,Gaming,13452.25,Medio
+PROD-0635,Apple Watch Ultra,Wearables,23037.60,Premium
+PROD-0636,JBL Flip 6,Cómputo,12392.82,Medio
+PROD-0637,iPhone 15 Pro,Gaming,26990.77,Premium
+PROD-0638,iPad Pro 12.9,Cómputo,42286.82,Lujo
+PROD-0639,AirPods Pro 2,Video,39490.25,Lujo
+PROD-0640,Samsung Galaxy S24,Audio,6652.45,Medio
+PROD-0641,Kindle Paperwhite,Fotografía,13703.73,Medio
+PROD-0642,MacBook Air M3,Cómputo,22601.20,Premium
+PROD-0643,Canon EOS R6,Wearables,35653.97,Lujo
+PROD-0644,GoPro Hero 12,Accesorios,10597.22,Medio
+PROD-0645,Razer Blade 16,Fotografía,39696.47,Lujo
+PROD-0646,Huawei MateBook,Video,24615.97,Premium
+PROD-0647,Sony PS5,Fotografía,40823.79,Lujo
+PROD-0648,Huawei MateBook,Video,3808.35,Accesible
+PROD-0649,Dell XPS 15,Audio,29542.98,Premium
+PROD-0650,Dell XPS 15,Accesorios,10122.58,Medio
+PROD-0651,Garmin Fenix 7,Telefonía,692.76,Económico
+PROD-0652,iPad Pro 12.9,Cómputo,31760.52,Lujo
+PROD-0653,Garmin Fenix 7,Cómputo,39602.15,Lujo
+PROD-0654,JBL Flip 6,Video,15850.10,Premium
+PROD-0655,GoPro Hero 12,Video,5249.30,Medio
+PROD-0656,LG OLED C3,Video,12236.70,Medio
+PROD-0657,Asus ROG Phone,Accesorios,10784.20,Medio
+PROD-0659,Lenovo ThinkPad X1,Audio,8455.73,Medio
+PROD-0662,iPhone 15 Pro,Audio,10262.35,Medio
+PROD-0663,Nintendo Switch OLED,Video,35039.03,Lujo
+PROD-0664,iPad Pro 12.9,Fotografía,11485.86,Medio
+PROD-0665,Kindle Paperwhite,Cómputo,17731.35,Premium
+PROD-0666,HP Spectre x360,Audio,20922.30,Premium
+PROD-0667,iPhone 15 Pro,Cómputo,18179.17,Premium
+PROD-0668,Samsung Galaxy S24,Gaming,29285.25,Premium
+PROD-0669,Dell XPS 15,Wearables,26023.98,Premium
+PROD-0670,Fitbit Sense 2,Wearables,13688.85,Medio
+PROD-0671,Microsoft Surface Pro,Wearables,39861.50,Lujo
+PROD-0672,Microsoft Surface Pro,Fotografía,33508.30,Lujo
+PROD-0673,Nintendo Switch OLED,Cómputo,16537.15,Premium
+PROD-0675,Nintendo Switch OLED,Accesorios,21065.47,Premium
+PROD-0676,Bose QC45,Video,7686.25,Medio
+PROD-0677,MacBook Air M3,Wearables,36597.06,Lujo
+PROD-0678,Razer Blade 16,Wearables,42366.97,Lujo
+PROD-0679,LG OLED C3,Accesorios,35447.10,Lujo
+PROD-0680,Samsung Galaxy S24,Fotografía,36192.20,Lujo
+PROD-0681,JBL Flip 6,Cómputo,3518.30,Accesible
+PROD-0682,Nintendo Switch OLED,Video,37459.10,Lujo
+PROD-0683,Microsoft Surface Pro,Gaming,13834.33,Medio
+PROD-0684,Nintendo Switch OLED,Audio,3602.72,Accesible
+PROD-0685,Samsung Tab S9,Accesorios,39488.22,Lujo
+PROD-0686,Samsung Galaxy S24,Fotografía,15217.81,Premium
+PROD-0687,JBL Flip 6,Video,31218.60,Lujo
+PROD-0688,Google Pixel 8,Accesorios,42167.83,Lujo
+PROD-0689,DJI Mini 3 Pro,Gaming,43903.56,Lujo
+PROD-0690,HP Spectre x360,Cómputo,43171.27,Lujo
+PROD-0691,Bose QC45,Accesorios,40270.30,Lujo
+PROD-0692,Asus ROG Phone,Video,22078.70,Premium
+PROD-0693,GoPro Hero 12,Gaming,2507.40,Accesible
+PROD-0694,Kindle Paperwhite,Video,6911.34,Medio
+PROD-0695,Xbox Series X,Video,36737.75,Lujo
+PROD-0696,Apple Watch Ultra,Wearables,26767.47,Premium
+PROD-0697,Garmin Fenix 7,Audio,8100.93,Medio
+PROD-0699,HP Spectre x360,Fotografía,39390.29,Lujo
+PROD-0700,DJI Mini 3 Pro,Video,14595.49,Medio
+PROD-0701,DJI Mini 3 Pro,Video,25368.56,Premium
+PROD-0702,Sony WH-1000XM5,Cómputo,34645.10,Lujo
+PROD-0703,Bose QC45,Wearables,43153.22,Lujo
+PROD-0704,Fitbit Sense 2,Telefonía,11783.43,Medio
+PROD-0705,Microsoft Surface Pro,Telefonía,16013.20,Premium
+PROD-0706,Fitbit Sense 2,Fotografía,34410.25,Lujo
+PROD-0707,Sony WH-1000XM5,Fotografía,20920.90,Premium
+PROD-0708,Asus ROG Phone,Audio,26622.26,Premium
+PROD-0709,LG OLED C3,Wearables,31964.30,Lujo
+PROD-0711,Huawei MateBook,Video,34748.88,Lujo
+PROD-0712,Kindle Paperwhite,Telefonía,1936.00,Accesible
+PROD-0714,Bose QC45,Audio,7817.57,Medio
+PROD-0715,Canon EOS R6,Gaming,30534.21,Lujo
+PROD-0716,Dell XPS 15,Accesorios,15670.38,Premium
+PROD-0717,LG OLED C3,Gaming,27884.85,Premium
+PROD-0719,Samsung Tab S9,Wearables,20006.00,Premium
+PROD-0721,Microsoft Surface Pro,Accesorios,39206.93,Lujo
+PROD-0722,iPad Pro 12.9,Audio,25498.20,Premium
+PROD-0723,Lenovo ThinkPad X1,Fotografía,26211.67,Premium
+PROD-0724,Garmin Fenix 7,Fotografía,7247.27,Medio
+PROD-0726,Canon EOS R6,Gaming,30121.88,Lujo
+PROD-0727,Kindle Paperwhite,Cómputo,6403.90,Medio
+PROD-0728,iPad Pro 12.9,Gaming,18305.88,Premium
+PROD-0729,JBL Flip 6,Cómputo,3088.58,Accesible
+PROD-0730,Google Pixel 8,Gaming,7757.58,Medio
+PROD-0732,Bose QC45,Fotografía,22123.67,Premium
+PROD-0733,Dell XPS 15,Cómputo,1441.65,Accesible
+PROD-0734,Xbox Series X,Wearables,38258.14,Lujo
+PROD-0735,Razer Blade 16,Fotografía,4636.62,Accesible
+PROD-0736,MacBook Air M3,Audio,17570.17,Premium
+PROD-0737,Samsung Tab S9,Gaming,5955.99,Medio
+PROD-0739,GoPro Hero 12,Telefonía,20473.53,Premium
+PROD-0740,HP Spectre x360,Accesorios,41925.10,Lujo
+PROD-0741,JBL Flip 6,Wearables,12578.09,Medio
+PROD-0742,GoPro Hero 12,Video,10040.05,Medio
+PROD-0743,Garmin Fenix 7,Telefonía,12168.65,Medio
+PROD-0744,Nintendo Switch OLED,Cómputo,36590.05,Lujo
+PROD-0745,DJI Mini 3 Pro,Fotografía,17557.92,Premium
+PROD-0746,Asus ROG Phone,Accesorios,9357.71,Medio
+PROD-0747,Xbox Series X,Gaming,8711.47,Medio
+PROD-0748,MacBook Air M3,Wearables,31988.89,Lujo
+PROD-0749,LG OLED C3,Audio,11686.37,Medio
+PROD-0750,LG OLED C3,Wearables,19674.90,Premium
+PROD-0751,Fitbit Sense 2,Telefonía,33639.45,Lujo
+PROD-0752,Lenovo ThinkPad X1,Telefonía,3087.05,Accesible
+PROD-0753,Kindle Paperwhite,Video,10678.68,Medio
+PROD-0754,iPhone 15 Pro,Accesorios,5550.46,Medio
+PROD-0755,Xbox Series X,Audio,40443.55,Lujo
+PROD-0756,Samsung Galaxy S24,Fotografía,20930.17,Premium
+PROD-0757,Samsung Galaxy S24,Accesorios,21664.37,Premium
+PROD-0758,Nintendo Switch OLED,Fotografía,41742.56,Lujo
+PROD-0759,AirPods Pro 2,Wearables,27278.31,Premium
+PROD-0760,Asus ROG Phone,Wearables,4520.25,Accesible
+PROD-0762,Bose QC45,Wearables,21064.93,Premium
+PROD-0763,Bose QC45,Video,15929.64,Premium
+PROD-0764,Apple Watch Ultra,Cómputo,41378.11,Lujo
+PROD-0765,Apple Watch Ultra,Audio,22216.25,Premium
+PROD-0767,LG OLED C3,Fotografía,28508.55,Premium
+PROD-0768,Google Pixel 8,Audio,33922.64,Lujo
+PROD-0769,Huawei MateBook,Video,17792.79,Premium
+PROD-0770,MacBook Air M3,Fotografía,12385.27,Medio
+PROD-0771,HP Spectre x360,Wearables,38123.75,Lujo
+PROD-0772,MacBook Air M3,Wearables,12683.40,Medio
+PROD-0773,Samsung Galaxy S24,Video,15474.17,Premium
+PROD-0774,Canon EOS R6,Fotografía,18773.12,Premium
+PROD-0775,Sony PS5,Audio,26831.45,Premium
+PROD-0776,Xbox Series X,Audio,6835.85,Medio
+PROD-0777,HP Spectre x360,Wearables,24044.69,Premium
+PROD-0778,Google Pixel 8,Cómputo,41393.80,Lujo
+PROD-0779,MacBook Air M3,Fotografía,21810.78,Premium
+PROD-0780,Samsung Tab S9,Video,8144.32,Medio
+PROD-0781,Nintendo Switch OLED,Wearables,42177.95,Lujo
+PROD-0782,Google Pixel 8,Wearables,42279.41,Lujo
+PROD-0783,iPhone 15 Pro,Cómputo,31870.06,Lujo
+PROD-0784,Kindle Paperwhite,Accesorios,11729.73,Medio
+PROD-0785,Samsung Tab S9,Telefonía,19344.50,Premium
+PROD-0786,LG OLED C3,Wearables,28016.22,Premium
+PROD-0787,MacBook Air M3,Telefonía,5331.02,Medio
+PROD-0788,Canon EOS R6,Cómputo,3095.22,Accesible
+PROD-0789,Fitbit Sense 2,Video,25586.40,Premium
+PROD-0790,AirPods Pro 2,Audio,44821.37,Lujo
+PROD-0791,AirPods Pro 2,Audio,10329.20,Medio
+PROD-0792,AirPods Pro 2,Accesorios,28062.85,Premium
+PROD-0793,Google Pixel 8,Accesorios,39839.82,Lujo
+PROD-0794,DJI Mini 3 Pro,Gaming,35985.60,Lujo
+PROD-0795,iPhone 15 Pro,Gaming,2358.24,Accesible
+PROD-0796,LG OLED C3,Gaming,31484.78,Lujo
+PROD-0797,MacBook Air M3,Audio,30962.40,Lujo
+PROD-0798,JBL Flip 6,Telefonía,27602.69,Premium
+PROD-0800,Dell XPS 15,Audio,26695.90,Premium
+PROD-0801,Apple Watch Ultra,Wearables,15054.12,Premium
+PROD-0802,JBL Flip 6,Cómputo,33233.04,Lujo
+PROD-0803,Kindle Paperwhite,Video,6513.67,Medio
+PROD-0804,Asus ROG Phone,Video,38691.62,Lujo
+PROD-0805,Sony WH-1000XM5,Audio,41573.14,Lujo
+PROD-0807,Bose QC45,Cómputo,11729.38,Medio
+PROD-0808,Samsung Galaxy S24,Cómputo,14985.42,Premium
+PROD-0809,Bose QC45,Accesorios,40034.40,Lujo
+PROD-0810,Asus ROG Phone,Cómputo,26808.60,Premium
+PROD-0811,Asus ROG Phone,Wearables,7284.90,Medio
+PROD-0812,HP Spectre x360,Cómputo,24832.15,Premium
+PROD-0813,MacBook Air M3,Video,1307.70,Accesible
+PROD-0814,GoPro Hero 12,Video,22583.92,Premium
+PROD-0815,Sony PS5,Gaming,32753.03,Lujo
+PROD-0816,Kindle Paperwhite,Gaming,17061.45,Premium
+PROD-0817,AirPods Pro 2,Fotografía,29524.60,Premium
+PROD-0818,JBL Flip 6,Audio,10377.85,Medio
+PROD-0819,Canon EOS R6,Telefonía,7034.08,Medio
+PROD-0820,iPhone 15 Pro,Audio,36722.88,Lujo
+PROD-0821,Dell XPS 15,Gaming,18980.15,Premium
+PROD-0822,Microsoft Surface Pro,Cómputo,3494.57,Accesible
+PROD-0823,HP Spectre x360,Video,36447.71,Lujo
+PROD-0824,Fitbit Sense 2,Accesorios,12874.05,Medio
+PROD-0825,JBL Flip 6,Video,34792.80,Lujo
+PROD-0826,JBL Flip 6,Audio,9940.57,Medio
+PROD-0827,AirPods Pro 2,Video,23664.72,Premium
+PROD-0828,Fitbit Sense 2,Gaming,24479.68,Premium
+PROD-0829,Sony PS5,Wearables,42531.65,Lujo
+PROD-0830,Garmin Fenix 7,Accesorios,2065.88,Accesible
+PROD-0832,Samsung Tab S9,Fotografía,37487.30,Lujo
+PROD-0833,MacBook Air M3,Audio,44510.99,Lujo
+PROD-0834,HP Spectre x360,Gaming,40047.52,Lujo
+PROD-0835,Sony PS5,Video,32909.77,Lujo
+PROD-0836,Xbox Series X,Gaming,39937.33,Lujo
+PROD-0837,Dell XPS 15,Audio,6096.53,Medio
+PROD-0839,Huawei MateBook,Cómputo,36205.22,Lujo
+PROD-0840,Sony PS5,Video,38553.08,Lujo
+PROD-0841,Kindle Paperwhite,Cómputo,9879.39,Medio
+PROD-0842,Samsung Galaxy S24,Video,21093.37,Premium
+PROD-0843,Xbox Series X,Cómputo,22444.97,Premium
+PROD-0845,Dell XPS 15,Cómputo,3702.47,Accesible
+PROD-0846,HP Spectre x360,Fotografía,43302.70,Lujo
+PROD-0847,MacBook Air M3,Audio,11916.62,Medio
+PROD-0849,Samsung Tab S9,Fotografía,43543.68,Lujo
+PROD-0850,Google Pixel 8,Telefonía,15018.85,Premium
+PROD-0851,Asus ROG Phone,Gaming,16910.95,Premium
+PROD-0852,Fitbit Sense 2,Wearables,11061.01,Medio
+PROD-0853,Microsoft Surface Pro,Telefonía,43044.78,Lujo
+PROD-0854,iPhone 15 Pro,Video,20327.30,Premium
+PROD-0855,iPhone 15 Pro,Cómputo,10543.58,Medio
+PROD-0856,iPad Pro 12.9,Accesorios,26945.80,Premium
+PROD-0857,GoPro Hero 12,Audio,14974.84,Premium
+PROD-0858,Sony WH-1000XM5,Audio,28537.08,Premium
+PROD-0859,Lenovo ThinkPad X1,Audio,28056.70,Premium
+PROD-0860,iPad Pro 12.9,Gaming,1840.13,Accesible
+PROD-0862,Huawei MateBook,Cómputo,27798.75,Premium
+PROD-0863,JBL Flip 6,Accesorios,18286.10,Premium
+PROD-0864,Samsung Tab S9,Telefonía,17004.22,Premium
+PROD-0865,Canon EOS R6,Accesorios,21630.17,Premium
+PROD-0867,Kindle Paperwhite,Telefonía,14428.51,Medio
+PROD-0868,Xbox Series X,Audio,26241.69,Premium
+PROD-0869,Sony WH-1000XM5,Telefonía,26859.89,Premium
+PROD-0870,Sony WH-1000XM5,Accesorios,34144.25,Lujo
+PROD-0871,LG OLED C3,Gaming,21505.75,Premium
+PROD-0872,Google Pixel 8,Gaming,16100.00,Premium
+PROD-0875,DJI Mini 3 Pro,Video,19997.85,Premium
+PROD-0877,Sony WH-1000XM5,Telefonía,35861.18,Lujo
+PROD-0878,Nintendo Switch OLED,Fotografía,17350.73,Premium
+PROD-0879,JBL Flip 6,Telefonía,2280.42,Accesible
+PROD-0880,DJI Mini 3 Pro,Audio,15740.10,Premium
+PROD-0882,Apple Watch Ultra,Wearables,306.25,Económico
+PROD-0883,Asus ROG Phone,Fotografía,9792.27,Medio
+PROD-0884,Xbox Series X,Gaming,13339.67,Medio
+PROD-0885,Xbox Series X,Accesorios,26010.60,Premium
+PROD-0886,Nintendo Switch OLED,Wearables,27138.22,Premium
+PROD-0887,Samsung Galaxy S24,Audio,34862.73,Lujo
+PROD-0888,Huawei MateBook,Video,27985.30,Premium
+PROD-0889,Apple Watch Ultra,Video,31197.47,Lujo
+PROD-0891,Apple Watch Ultra,Video,33804.67,Lujo
+PROD-0892,Samsung Galaxy S24,Cómputo,37048.24,Lujo
+PROD-0893,Dell XPS 15,Cómputo,4407.69,Accesible
+PROD-0894,GoPro Hero 12,Gaming,3444.53,Accesible
+PROD-0895,iPad Pro 12.9,Video,27276.38,Premium
+PROD-0896,Kindle Paperwhite,Gaming,22238.04,Premium
+PROD-0897,JBL Flip 6,Audio,20219.33,Premium
+PROD-0898,iPhone 15 Pro,Gaming,33459.74,Lujo
+PROD-0899,Bose QC45,Audio,25715.20,Premium
+PROD-0900,Kindle Paperwhite,Gaming,22428.15,Premium
+PROD-0901,Canon EOS R6,Wearables,14280.65,Medio
+PROD-0902,Samsung Galaxy S24,Telefonía,34078.80,Lujo
+PROD-0903,GoPro Hero 12,Video,12768.88,Medio
+PROD-0904,Samsung Tab S9,Accesorios,24305.05,Premium
+PROD-0905,Asus ROG Phone,Gaming,16351.82,Premium
+PROD-0906,Samsung Galaxy S24,Telefonía,16401.00,Premium
+PROD-0907,Asus ROG Phone,Audio,9030.35,Medio
+PROD-0908,iPhone 15 Pro,Audio,23307.53,Premium
+PROD-0909,Sony PS5,Gaming,25063.02,Premium
+PROD-0910,LG OLED C3,Gaming,14643.55,Medio
+PROD-0911,HP Spectre x360,Wearables,25846.82,Premium
+PROD-0913,Asus ROG Phone,Gaming,30872.50,Lujo
+PROD-0914,Bose QC45,Telefonía,17224.20,Premium
+PROD-0916,DJI Mini 3 Pro,Fotografía,18552.68,Premium
+PROD-0917,Google Pixel 8,Audio,17869.88,Premium
+PROD-0918,JBL Flip 6,Video,17631.69,Premium
+PROD-0919,Microsoft Surface Pro,Video,5351.33,Medio
+PROD-0920,JBL Flip 6,Cómputo,20158.08,Premium
+PROD-0921,Lenovo ThinkPad X1,Audio,15002.57,Premium
+PROD-0922,Samsung Tab S9,Wearables,32479.30,Lujo
+PROD-0923,MacBook Air M3,Gaming,29516.38,Premium
+PROD-0924,Razer Blade 16,Accesorios,5660.14,Medio
+PROD-0925,Dell XPS 15,Accesorios,26779.20,Premium
+PROD-0926,Microsoft Surface Pro,Wearables,18118.97,Premium
+PROD-0927,Microsoft Surface Pro,Cómputo,9221.07,Medio
+PROD-0928,Bose QC45,Telefonía,19106.69,Premium
+PROD-0929,Razer Blade 16,Cómputo,42112.58,Lujo
+PROD-0930,Dell XPS 15,Cómputo,3056.28,Accesible
+PROD-0932,Samsung Galaxy S24,Cómputo,5771.68,Medio
+PROD-0933,HP Spectre x360,Audio,14314.83,Medio
+PROD-0934,iPad Pro 12.9,Video,42386.40,Lujo
+PROD-0935,Razer Blade 16,Accesorios,31224.55,Lujo
+PROD-0936,iPad Pro 12.9,Accesorios,22173.72,Premium
+PROD-0938,Sony PS5,Audio,32296.34,Lujo
+PROD-0939,Samsung Tab S9,Wearables,43254.50,Lujo
+PROD-0940,Sony WH-1000XM5,Telefonía,18698.58,Premium
+PROD-0941,Dell XPS 15,Cómputo,15366.10,Premium
+PROD-0942,Microsoft Surface Pro,Gaming,21965.91,Premium
+PROD-0944,iPhone 15 Pro,Cómputo,31766.53,Lujo
+PROD-0945,Canon EOS R6,Video,37238.44,Lujo
+PROD-0946,Xbox Series X,Telefonía,42507.40,Lujo
+PROD-0947,Google Pixel 8,Accesorios,41096.65,Lujo
+PROD-0949,JBL Flip 6,Video,36342.08,Lujo
+PROD-0950,Sony PS5,Cómputo,41220.20,Lujo
+PROD-0951,Garmin Fenix 7,Gaming,43281.50,Lujo
+PROD-0952,Razer Blade 16,Gaming,7659.15,Medio
+PROD-0953,GoPro Hero 12,Accesorios,17543.81,Premium
+PROD-0954,Huawei MateBook,Gaming,40822.80,Lujo
+PROD-0955,Dell XPS 15,Fotografía,24115.17,Premium
+PROD-0956,Lenovo ThinkPad X1,Fotografía,16035.95,Premium
+PROD-0957,GoPro Hero 12,Telefonía,27962.55,Premium
+PROD-0958,Garmin Fenix 7,Fotografía,6253.32,Medio
+PROD-0960,HP Spectre x360,Audio,13025.20,Medio
+PROD-0961,Samsung Galaxy S24,Gaming,20293.14,Premium
+PROD-0963,Asus ROG Phone,Telefonía,21804.12,Premium
+PROD-0964,Sony WH-1000XM5,Accesorios,11629.45,Medio
+PROD-0965,iPad Pro 12.9,Video,35260.58,Lujo
+PROD-0966,Lenovo ThinkPad X1,Accesorios,14855.27,Premium
+PROD-0968,Xbox Series X,Audio,41492.15,Lujo
+PROD-0969,HP Spectre x360,Fotografía,38777.55,Lujo
+PROD-0971,Asus ROG Phone,Video,11705.75,Medio
+PROD-0973,GoPro Hero 12,Telefonía,41873.10,Lujo
+PROD-0975,Canon EOS R6,Video,29758.59,Premium
+PROD-0976,Garmin Fenix 7,Audio,42069.65,Lujo
+PROD-0977,DJI Mini 3 Pro,Audio,35406.09,Lujo
+PROD-0978,DJI Mini 3 Pro,Telefonía,37387.52,Lujo
+PROD-0979,iPhone 15 Pro,Gaming,30239.88,Lujo
+PROD-0980,Microsoft Surface Pro,Gaming,43171.45,Lujo
+PROD-0981,AirPods Pro 2,Audio,42454.86,Lujo
+PROD-0982,Dell XPS 15,Video,2952.88,Accesible
+PROD-0984,MacBook Air M3,Fotografía,28499.39,Premium
+PROD-0985,Bose QC45,Video,5714.94,Medio
+PROD-0986,Microsoft Surface Pro,Fotografía,12142.90,Medio
+PROD-0987,Microsoft Surface Pro,Video,41118.59,Lujo
+PROD-0988,Dell XPS 15,Wearables,11981.38,Medio
+PROD-0989,Bose QC45,Accesorios,36497.75,Lujo
+PROD-0990,Samsung Galaxy S24,Accesorios,6807.47,Medio
+PROD-0991,AirPods Pro 2,Audio,40447.66,Lujo
+PROD-0993,Google Pixel 8,Video,13702.50,Medio
+PROD-0995,Dell XPS 15,Cómputo,42256.57,Lujo
+PROD-0996,Sony WH-1000XM5,Video,13661.55,Medio
+PROD-0997,Kindle Paperwhite,Accesorios,20218.89,Premium
+PROD-0998,Canon EOS R6,Wearables,34329.97,Lujo
+PROD-0999,iPad Pro 12.9,Telefonía,9881.40,Medio
+PROD-1000,Huawei MateBook,Telefonía,5530.82,Medio

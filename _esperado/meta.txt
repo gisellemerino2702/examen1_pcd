@@ -1,0 +1,12 @@
+variante=electronica
+matricula=2025631038
+decimales=2
+n_registros_validos=890
+n_grupos=8
+hash_datos=b4f5d7cec6e4a33962a1a7255d587cf99c4bf6762b5c3b53743ec65f783e7bff
+archivo_datos=inventario_productos.csv
+clase_0=Económico,None,1122.24
+clase_1=Accesible,1122.24,4734.14
+clase_2=Medio,4734.14,14731.39
+clase_3=Premium,14731.39,30092.06
+clase_4=Lujo,30092.06,None
