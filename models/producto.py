@@ -12,7 +12,9 @@ class Producto:
             return "Economico"
         elif 1122.24 <= valor < 4734.14:
             return "Accesible"
-        elif 4734.14 <= valor < 30092.06:
+        elif 4734.14 <= valor <= 14731.39:
+            return "Medio"
+        elif 14731.39 <= valor < 30092.06:
             return "Premium"
         else: 
             return "Lujo"
